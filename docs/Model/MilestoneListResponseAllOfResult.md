@@ -1,4 +1,4 @@
-# # MilestoneListResponseAllOfResult
+# MilestoneListResponseAllOfResult
 
 ## Properties
 

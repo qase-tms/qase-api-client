@@ -1,4 +1,4 @@
-# # ReviewBulkResponseAllOfResultItems
+# ReviewBulkResponseAllOfResultItems
 
 ## Properties
 

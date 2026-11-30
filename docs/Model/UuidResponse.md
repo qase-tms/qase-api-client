@@ -1,4 +1,4 @@
-# # UuidResponse
+# UuidResponse
 
 ## Properties
 

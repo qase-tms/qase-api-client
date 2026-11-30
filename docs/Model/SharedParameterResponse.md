@@ -1,4 +1,4 @@
-# # SharedParameterResponse
+# SharedParameterResponse
 
 ## Properties
 

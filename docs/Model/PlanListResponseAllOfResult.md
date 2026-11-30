@@ -1,4 +1,4 @@
-# # PlanListResponseAllOfResult
+# PlanListResponseAllOfResult
 
 ## Properties
 

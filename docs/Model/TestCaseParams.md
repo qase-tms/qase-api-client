@@ -1,4 +1,4 @@
-# # TestCaseParams
+# TestCaseParams
 
 ## Properties
 

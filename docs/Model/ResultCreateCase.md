@@ -1,4 +1,4 @@
-# # ResultCreateCase
+# ResultCreateCase
 
 ## Properties
 

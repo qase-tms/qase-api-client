@@ -1,4 +1,4 @@
-# # TestCaseListResponse
+# TestCaseListResponse
 
 ## Properties
 

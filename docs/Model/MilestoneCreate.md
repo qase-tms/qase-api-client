@@ -1,4 +1,4 @@
-# # MilestoneCreate
+# MilestoneCreate
 
 ## Properties
 

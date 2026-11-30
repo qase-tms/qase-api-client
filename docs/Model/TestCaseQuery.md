@@ -1,4 +1,4 @@
-# # TestCaseQuery
+# TestCaseQuery
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # SearchResponseAllOfResultEntities
+# SearchResponseAllOfResultEntities
 
 ## Properties
 

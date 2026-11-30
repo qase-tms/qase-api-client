@@ -1,4 +1,4 @@
-# # DefectQuery
+# DefectQuery
 
 ## Properties
 

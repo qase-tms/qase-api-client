@@ -1,4 +1,4 @@
-# # SharedParameter
+# SharedParameter
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # RunResponse
+# RunResponse
 
 ## Properties
 

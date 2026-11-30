@@ -1,4 +1,4 @@
-# # ResultCreateBulk
+# ResultCreateBulk
 
 ## Properties
 

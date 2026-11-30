@@ -1,4 +1,4 @@
-# # SearchResponseAllOfResult
+# SearchResponseAllOfResult
 
 ## Properties
 

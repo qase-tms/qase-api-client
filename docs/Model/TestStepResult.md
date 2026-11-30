@@ -1,4 +1,4 @@
-# # TestStepResult
+# TestStepResult
 
 ## Properties
 

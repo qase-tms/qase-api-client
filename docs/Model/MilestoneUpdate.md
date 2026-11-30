@@ -1,4 +1,4 @@
-# # MilestoneUpdate
+# MilestoneUpdate
 
 ## Properties
 

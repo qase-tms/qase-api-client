@@ -1,4 +1,4 @@
-# # PlanDetailed
+# PlanDetailed
 
 ## Properties
 

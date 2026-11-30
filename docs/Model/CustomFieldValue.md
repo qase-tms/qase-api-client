@@ -1,4 +1,4 @@
-# # CustomFieldValue
+# CustomFieldValue
 
 ## Properties
 

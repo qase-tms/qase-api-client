@@ -1,4 +1,4 @@
-# # ResultUpdate
+# ResultUpdate
 
 ## Properties
 

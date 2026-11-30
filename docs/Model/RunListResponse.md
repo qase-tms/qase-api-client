@@ -1,4 +1,4 @@
-# # RunListResponse
+# RunListResponse
 
 ## Properties
 

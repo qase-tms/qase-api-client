@@ -1,4 +1,4 @@
-# # QqlDefect
+# QqlDefect
 
 ## Properties
 

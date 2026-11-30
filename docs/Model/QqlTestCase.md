@@ -1,4 +1,4 @@
-# # QqlTestCase
+# QqlTestCase
 
 ## Properties
 

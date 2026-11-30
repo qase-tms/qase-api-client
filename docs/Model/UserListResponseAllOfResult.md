@@ -1,4 +1,4 @@
-# # UserListResponseAllOfResult
+# UserListResponseAllOfResult
 
 ## Properties
 

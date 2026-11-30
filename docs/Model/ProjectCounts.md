@@ -1,4 +1,4 @@
-# # ProjectCounts
+# ProjectCounts
 
 ## Properties
 

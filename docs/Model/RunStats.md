@@ -1,4 +1,4 @@
-# # RunStats
+# RunStats
 
 ## Properties
 

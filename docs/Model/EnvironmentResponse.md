@@ -1,4 +1,4 @@
-# # EnvironmentResponse
+# EnvironmentResponse
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # AuthorListResponse
+# AuthorListResponse
 
 ## Properties
 

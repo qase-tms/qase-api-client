@@ -1,4 +1,4 @@
-# # SuiteDelete
+# SuiteDelete
 
 ## Properties
 

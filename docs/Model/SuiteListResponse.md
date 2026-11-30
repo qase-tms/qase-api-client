@@ -1,4 +1,4 @@
-# # SuiteListResponse
+# SuiteListResponse
 
 ## Properties
 

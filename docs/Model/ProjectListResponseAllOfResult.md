@@ -1,4 +1,4 @@
-# # ProjectListResponseAllOfResult
+# ProjectListResponseAllOfResult
 
 ## Properties
 

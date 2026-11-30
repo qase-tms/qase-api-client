@@ -1,4 +1,4 @@
-# # RunQuery
+# RunQuery
 
 ## Properties
 

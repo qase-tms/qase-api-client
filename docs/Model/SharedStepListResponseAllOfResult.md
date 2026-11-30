@@ -1,4 +1,4 @@
-# # SharedStepListResponseAllOfResult
+# SharedStepListResponseAllOfResult
 
 ## Properties
 

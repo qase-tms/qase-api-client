@@ -1,4 +1,4 @@
-# # AuthorResponse
+# AuthorResponse
 
 ## Properties
 

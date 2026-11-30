@@ -1,4 +1,4 @@
-# # RunExternalIssues
+# RunExternalIssues
 
 ## Properties
 

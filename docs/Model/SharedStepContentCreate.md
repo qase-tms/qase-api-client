@@ -1,4 +1,4 @@
-# # SharedStepContentCreate
+# SharedStepContentCreate
 
 ## Properties
 

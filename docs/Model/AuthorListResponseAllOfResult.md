@@ -1,4 +1,4 @@
-# # AuthorListResponseAllOfResult
+# AuthorListResponseAllOfResult
 
 ## Properties
 

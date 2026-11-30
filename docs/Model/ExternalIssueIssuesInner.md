@@ -1,4 +1,4 @@
-# # ExternalIssueIssuesInner
+# ExternalIssueIssuesInner
 
 ## Properties
 

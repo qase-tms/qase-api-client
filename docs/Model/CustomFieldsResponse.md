@@ -1,4 +1,4 @@
-# # CustomFieldsResponse
+# CustomFieldsResponse
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # HashResponseAllOfResult
+# HashResponseAllOfResult
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # MilestoneListResponse
+# MilestoneListResponse
 
 ## Properties
 

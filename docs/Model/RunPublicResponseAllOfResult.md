@@ -1,4 +1,4 @@
-# # RunPublicResponseAllOfResult
+# RunPublicResponseAllOfResult
 
 ## Properties
 

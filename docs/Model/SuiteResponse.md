@@ -1,4 +1,4 @@
-# # SuiteResponse
+# SuiteResponse
 
 ## Properties
 

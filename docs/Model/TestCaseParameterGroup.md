@@ -1,4 +1,4 @@
-# # TestCaseParameterGroup
+# TestCaseParameterGroup
 
 ## Properties
 
