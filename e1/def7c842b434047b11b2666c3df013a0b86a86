@@ -1,0 +1,823 @@
+composer.json
+  s_69e611107e341c::t_2eb795adcfae46 41
+composer.lock
+  s_69e611107e341c::t_a83dd181551d2d 7
+docs/Api/RunsApi.md
+  s_69e611107e341c::t_e19218b628de9d 22,27,68
+docs/Api/SharedParametersApi.md
+  s_69e611107e341c::t_5d16964f4de71f 79,123,269,313
+docs/Model/Attachment.md
+  s_69e611107e341c::t_fbc421091e3973 1
+docs/Model/AttachmentGet.md
+  s_69e611107e341c::t_602ad057b9d825 1
+docs/Model/AttachmentHash.md
+  s_69e611107e341c::t_d38999178b0b76 1
+docs/Model/AttachmentListResponse.md
+  s_69e611107e341c::t_afc7183c00b421 1
+docs/Model/AttachmentListResponseAllOfResult.md
+  s_69e611107e341c::t_f2be666c548940 1
+docs/Model/AttachmentResponse.md
+  s_69e611107e341c::t_7d8f1731bc5ef8 1
+docs/Model/AttachmentUploadsResponse.md
+  s_69e611107e341c::t_25c0ca9a35fe01 1
+docs/Model/Attachmentupload.md
+  s_69e611107e341c::t_cbdaea07fd9dac 1
+docs/Model/Author.md
+  s_69e611107e341c::t_33101f59f4e614 1
+docs/Model/AuthorListResponse.md
+  s_69e611107e341c::t_6886f606f10af2 1
+docs/Model/AuthorListResponseAllOfResult.md
+  s_69e611107e341c::t_6aab579a9c748c 1
+docs/Model/AuthorResponse.md
+  s_69e611107e341c::t_26856cfe83e232 1
+docs/Model/BaseResponse.md
+  s_69e611107e341c::t_ec2fdf778b4ac7 1
+docs/Model/Bulk200Response.md
+  s_69e611107e341c::t_5bdd78816c129a 1
+docs/Model/Bulk200ResponseAllOfResult.md
+  s_69e611107e341c::t_27325a3820fc65 1
+docs/Model/Configuration.md
+  s_69e611107e341c::t_a5e2cd606bbb97 1
+docs/Model/ConfigurationCreate.md
+  s_69e611107e341c::t_357396bc29fae5 1
+docs/Model/ConfigurationGroup.md
+  s_69e611107e341c::t_d6c6de6fb37b80 1
+docs/Model/ConfigurationGroupCreate.md
+  s_69e611107e341c::t_4127ab2e594f47 1
+docs/Model/ConfigurationListResponse.md
+  s_69e611107e341c::t_3dffeeb3657ad3 1
+docs/Model/ConfigurationListResponseAllOfResult.md
+  s_69e611107e341c::t_344f4a08457b00 1
+docs/Model/CustomField.md
+  s_69e611107e341c::t_e79da8953b1099 1
+docs/Model/CustomFieldCreate.md
+  s_69e611107e341c::t_d7c3d9b23f3adc 1
+docs/Model/CustomFieldCreateValueInner.md
+  s_69e611107e341c::t_db2ad3faa60e18 1
+docs/Model/CustomFieldListResponse.md
+  s_69e611107e341c::t_ab3e063f6b1f96 1
+docs/Model/CustomFieldResponse.md
+  s_69e611107e341c::t_9e77db1325fd72 1
+docs/Model/CustomFieldUpdate.md
+  s_69e611107e341c::t_25106b3e5ea35c 1
+docs/Model/CustomFieldValue.md
+  s_69e611107e341c::t_434784c0113fdc 1
+docs/Model/CustomFieldsResponse.md
+  s_69e611107e341c::t_b219216eddfc71 1
+docs/Model/CustomFieldsResponseAllOfResult.md
+  s_69e611107e341c::t_4d013a8c6baa23 1
+docs/Model/Defect.md
+  s_69e611107e341c::t_9cdfb15f467a4e 1
+docs/Model/DefectCreate.md
+  s_69e611107e341c::t_0ffd676cdb0b6b 1
+docs/Model/DefectListResponse.md
+  s_69e611107e341c::t_f169d82c4e2cd4 1
+docs/Model/DefectListResponseAllOfResult.md
+  s_69e611107e341c::t_68baeb583910c2 1
+docs/Model/DefectQuery.md
+  s_69e611107e341c::t_7cf4b05fbe02b6 1
+docs/Model/DefectResponse.md
+  s_69e611107e341c::t_04dd6d3a357d8b 1
+docs/Model/DefectStatus.md
+  s_69e611107e341c::t_f46a370f3f3d4f 1
+docs/Model/DefectUpdate.md
+  s_69e611107e341c::t_0efe2892712d31 1
+docs/Model/Environment.md
+  s_69e611107e341c::t_afe949fe0ecf53 1
+docs/Model/EnvironmentCreate.md
+  s_69e611107e341c::t_9d5b4e2f45f55a 1
+docs/Model/EnvironmentListResponse.md
+  s_69e611107e341c::t_97347ffd49491a 1
+docs/Model/EnvironmentListResponseAllOfResult.md
+  s_69e611107e341c::t_376019e9a1f5a6 1
+docs/Model/EnvironmentResponse.md
+  s_69e611107e341c::t_cf03b729cd803a 1
+docs/Model/EnvironmentUpdate.md
+  s_69e611107e341c::t_16c836cbe5cd76 1
+docs/Model/ExternalIssue.md
+  s_69e611107e341c::t_bc0263702db1db 1
+docs/Model/ExternalIssueIssuesInner.md
+  s_69e611107e341c::t_fff5361bec6645 1
+docs/Model/HashResponse.md
+  s_69e611107e341c::t_380356d5177dd1 1
+docs/Model/HashResponseAllOfResult.md
+  s_69e611107e341c::t_ad43561db80a4a 1
+docs/Model/IdResponse.md
+  s_69e611107e341c::t_0a76013857fa0b 1
+docs/Model/IdResponseAllOfResult.md
+  s_69e611107e341c::t_3dd1227602ea7f 1
+docs/Model/Milestone.md
+  s_69e611107e341c::t_57826ef7e4f24d 1
+docs/Model/MilestoneCreate.md
+  s_69e611107e341c::t_413080a23bbaaf 1
+docs/Model/MilestoneListResponse.md
+  s_69e611107e341c::t_520c24a2a63093 1
+docs/Model/MilestoneListResponseAllOfResult.md
+  s_69e611107e341c::t_8b124f4f298116 1
+docs/Model/MilestoneResponse.md
+  s_69e611107e341c::t_ed57a72a652b41 1
+docs/Model/MilestoneUpdate.md
+  s_69e611107e341c::t_274ff933fb4fcc 1
+docs/Model/ParameterGroup.md
+  s_69e611107e341c::t_625343c70002a3 1
+docs/Model/ParameterShared.md
+  s_69e611107e341c::t_b2b3d0b874f56d 1
+docs/Model/ParameterSingle.md
+  s_69e611107e341c::t_dc01a77d32fe37 1
+docs/Model/Plan.md
+  s_69e611107e341c::t_ef64c97f7f2ce4 1
+docs/Model/PlanCreate.md
+  s_69e611107e341c::t_34e2dfc678c0b4 1
+docs/Model/PlanDetailed.md
+  s_69e611107e341c::t_b9436c79b8b004 1
+docs/Model/PlanDetailedAllOfCases.md
+  s_69e611107e341c::t_9bffe96faa5f9c 1
+docs/Model/PlanListResponse.md
+  s_69e611107e341c::t_ccbe86787fe278 1
+docs/Model/PlanListResponseAllOfResult.md
+  s_69e611107e341c::t_5132a27287b436 1
+docs/Model/PlanQuery.md
+  s_69e611107e341c::t_cb3eff51aeca5e 1
+docs/Model/PlanResponse.md
+  s_69e611107e341c::t_8eabf2ef351410 1
+docs/Model/PlanUpdate.md
+  s_69e611107e341c::t_6de6d6aa135404 1
+docs/Model/Project.md
+  s_69e611107e341c::t_dd6f47fad26fd2 1
+docs/Model/ProjectAccess.md
+  s_69e611107e341c::t_59847bf8eeb386 1
+docs/Model/ProjectCodeResponse.md
+  s_69e611107e341c::t_82f715ce3a405a 1
+docs/Model/ProjectCodeResponseAllOfResult.md
+  s_69e611107e341c::t_8110bfcde2e59e 1
+docs/Model/ProjectCounts.md
+  s_69e611107e341c::t_e0265975e13759 1
+docs/Model/ProjectCountsDefects.md
+  s_69e611107e341c::t_f2082e61ef1f86 1
+docs/Model/ProjectCountsRuns.md
+  s_69e611107e341c::t_66f15cf1ce7b62 1
+docs/Model/ProjectCreate.md
+  s_69e611107e341c::t_8b9c1b79296762 1
+docs/Model/ProjectListResponse.md
+  s_69e611107e341c::t_28f5b5a8d965ad 1
+docs/Model/ProjectListResponseAllOfResult.md
+  s_69e611107e341c::t_f93c638321fa29 1
+docs/Model/ProjectResponse.md
+  s_69e611107e341c::t_cbca893ec42257 1
+docs/Model/QqlDefect.md
+  s_69e611107e341c::t_0c18c672e998ee 1
+docs/Model/QqlPlan.md
+  s_69e611107e341c::t_5595527e556cb8 1
+docs/Model/QqlTestCase.md
+  s_69e611107e341c::t_0ae0410ee4a294 1
+docs/Model/QqlTestCaseParams.md
+  s_69e611107e341c::t_1e381f6fcada34 1
+docs/Model/Requirement.md
+  s_69e611107e341c::t_aa896e922d33ac 1
+docs/Model/RequirementQuery.md
+  s_69e611107e341c::t_7a3f6acef57c67 1
+docs/Model/Response.md
+  s_69e611107e341c::t_55e95138ff5e7d 1
+docs/Model/Result.md
+  s_69e611107e341c::t_96e67b957f91dc 1
+docs/Model/ResultCreate.md
+  s_69e611107e341c::t_27c809dde773f0 1
+docs/Model/ResultCreateBulk.md
+  s_69e611107e341c::t_ab7730b0f2fb5b 1
+docs/Model/ResultCreateCase.md
+  s_69e611107e341c::t_17cef57c55658b 1
+docs/Model/ResultCreateResponse.md
+  s_69e611107e341c::t_75d7ace9ea9494 1
+docs/Model/ResultCreateResponseAllOfResult.md
+  s_69e611107e341c::t_18aedd8c17b81c 1
+docs/Model/ResultListResponse.md
+  s_69e611107e341c::t_d296fe6720413c 1
+docs/Model/ResultListResponseAllOfResult.md
+  s_69e611107e341c::t_a737ee80bfe123 1,7-9
+docs/Model/ResultQuery.md
+  s_69e611107e341c::t_ad2a8b0ea9ca9e 1
+docs/Model/ResultResponse.md
+  s_69e611107e341c::t_71b204fd86eae7 1
+docs/Model/ResultUpdate.md
+  s_69e611107e341c::t_d39d3863f5aa3e 1
+docs/Model/Review.md
+  s_69e611107e341c::t_ffa20de99bd417 1
+docs/Model/ReviewBulk.md
+  s_69e611107e341c::t_b2eeb96ed2f358 1
+docs/Model/ReviewBulkResponse.md
+  s_69e611107e341c::t_db7391cbae03e8 1
+docs/Model/ReviewBulkResponseAllOfResult.md
+  s_69e611107e341c::t_0b2c1542d05f50 1
+docs/Model/ReviewBulkResponseAllOfResultItems.md
+  s_69e611107e341c::t_da0dc05998e5c1 1
+docs/Model/ReviewCaseData.md
+  s_69e611107e341c::t_5b6a62323c5479 1
+docs/Model/ReviewCreate.md
+  s_69e611107e341c::t_8e68473d61cc76 1
+docs/Model/ReviewDetailed.md
+  s_69e611107e341c::t_71ff7f7a304642 1
+docs/Model/ReviewListResponse.md
+  s_69e611107e341c::t_dfdd93199f6493 1
+docs/Model/ReviewListResponseAllOfResult.md
+  s_69e611107e341c::t_01e914923a8161 1
+docs/Model/ReviewProposedCase.md
+  s_69e611107e341c::t_63fd878dc365a9 1
+docs/Model/ReviewProposedStep.md
+  s_69e611107e341c::t_91d6814f9a43cd 1
+docs/Model/ReviewResponse.md
+  s_69e611107e341c::t_1204b65b1c6005 1
+docs/Model/ReviewReviewersInner.md
+  s_69e611107e341c::t_45820787ba93b2 1
+docs/Model/ReviewStepData.md
+  s_69e611107e341c::t_12b256de5c2a05 1
+docs/Model/ReviewUpdate.md
+  s_69e611107e341c::t_fb4398e8478525 1
+docs/Model/Run.md
+  s_69e611107e341c::t_a213c3fa87eee6 1
+docs/Model/RunCompleteResponse.md
+  s_69e611107e341c::t_7cb00991bef2d5 1,8
+docs/Model/RunCompleteResponseAllOfResult.md
+  s_69e611107e341c::t_2de0e237bae5f0 1-9
+docs/Model/RunCreate.md
+  s_69e611107e341c::t_806867328d7c34 1
+docs/Model/RunCreateCloudRunConfig.md
+  s_69e611107e341c::t_b299a6f677f2ac 1
+docs/Model/RunEnvironment.md
+  s_69e611107e341c::t_e95aeee4bcf393 1
+docs/Model/RunExternalIssue.md
+  s_69e611107e341c::t_162d977a1b9cd7 1
+docs/Model/RunListResponse.md
+  s_69e611107e341c::t_dcf55d861d9924 1
+docs/Model/RunListResponseAllOfResult.md
+  s_69e611107e341c::t_b8e70313c3e54c 1
+docs/Model/RunMilestone.md
+  s_69e611107e341c::t_a6fe9ba17ba690 1
+docs/Model/RunPublic.md
+  s_69e611107e341c::t_677fc85c2aa808 1
+docs/Model/RunPublicResponse.md
+  s_69e611107e341c::t_4a3f7ada40a4dc 1
+docs/Model/RunPublicResponseAllOfResult.md
+  s_69e611107e341c::t_2b03961acdb190 1
+docs/Model/RunQuery.md
+  s_69e611107e341c::t_bc7e6ba04d3af0 1
+docs/Model/RunResponse.md
+  s_69e611107e341c::t_da2ff3015eb834 1
+docs/Model/RunStats.md
+  s_69e611107e341c::t_35983a82afa4f1 1
+docs/Model/RunexternalIssues.md
+  s_69e611107e341c::t_a9b2c8c51bfcfe 1
+docs/Model/RunexternalIssuesLinksInner.md
+  s_69e611107e341c::t_e2080fbed8d2b0 1
+docs/Model/Runupdate.md
+  s_69e611107e341c::t_45a17f24d70633 1
+docs/Model/SearchResponse.md
+  s_69e611107e341c::t_2accfc7a060bd6 1
+docs/Model/SearchResponseAllOfResult.md
+  s_69e611107e341c::t_a2b85b7ed5318b 1
+docs/Model/SearchResponseAllOfResultEntities.md
+  s_69e611107e341c::t_1e7c93fd97cbdf 1
+docs/Model/SharedParameter.md
+  s_69e611107e341c::t_9c339ca07e3da0 1
+docs/Model/SharedParameterCreate.md
+  s_69e611107e341c::t_aa67f59e43f995 1
+docs/Model/SharedParameterListResponse.md
+  s_69e611107e341c::t_8b8814823f67a1 1
+docs/Model/SharedParameterListResponseAllOfResult.md
+  s_69e611107e341c::t_449bb2cdc9fe0e 1
+docs/Model/SharedParameterParameter.md
+  s_69e611107e341c::t_9f1d6c574b1e20 1
+docs/Model/SharedParameterResponse.md
+  s_69e611107e341c::t_9884e03d25911d 1
+docs/Model/SharedParameterUpdate.md
+  s_69e611107e341c::t_ea77ce5411e042 1
+docs/Model/SharedStep.md
+  s_69e611107e341c::t_0c20fb0b599ecd 1
+docs/Model/SharedStepContent.md
+  s_69e611107e341c::t_d76bb3ed8bddc7 1
+docs/Model/SharedStepContentCreate.md
+  s_69e611107e341c::t_de4a6ed89d5b50 1
+docs/Model/SharedStepCreate.md
+  s_69e611107e341c::t_99de0e3614225e 1
+docs/Model/SharedStepListResponse.md
+  s_69e611107e341c::t_7dc495a49c8f0e 1
+docs/Model/SharedStepListResponseAllOfResult.md
+  s_69e611107e341c::t_e9556d15e2d152 1
+docs/Model/SharedStepResponse.md
+  s_69e611107e341c::t_b7f865715bee18 1
+docs/Model/SharedStepUpdate.md
+  s_69e611107e341c::t_f1f93f580f5b4d 1
+docs/Model/Suite.md
+  s_69e611107e341c::t_7656cb5b525001 1
+docs/Model/SuiteCreate.md
+  s_69e611107e341c::t_b27f0bccd42137 1
+docs/Model/SuiteDelete.md
+  s_69e611107e341c::t_47830c4d27b517 1
+docs/Model/SuiteListResponse.md
+  s_69e611107e341c::t_395c3cacf29c8c 1
+docs/Model/SuiteListResponseAllOfResult.md
+  s_69e611107e341c::t_6467fa7906b988 1
+docs/Model/SuiteResponse.md
+  s_69e611107e341c::t_9441260cd3ad22 1
+docs/Model/SuiteUpdate.md
+  s_69e611107e341c::t_f8db484524fbb0 1
+docs/Model/SystemField.md
+  s_69e611107e341c::t_2ca5190f337e5a 1
+docs/Model/SystemFieldListResponse.md
+  s_69e611107e341c::t_1ac1923b8b7d86 1
+docs/Model/SystemFieldOption.md
+  s_69e611107e341c::t_ed6df2ce560b7f 1
+docs/Model/TagValue.md
+  s_69e611107e341c::t_ceb68b7228da01 1
+docs/Model/TestCase.md
+  s_69e611107e341c::t_4a5adab3f28403 1
+docs/Model/TestCaseCreate.md
+  s_69e611107e341c::t_0b3dd184a25a57 1
+docs/Model/TestCaseExternalIssues.md
+  s_69e611107e341c::t_40a9cd2e9ca671 1
+docs/Model/TestCaseExternalIssuesLinksInner.md
+  s_69e611107e341c::t_832c95b1ba9183 1
+docs/Model/TestCaseListResponse.md
+  s_69e611107e341c::t_b773d01e5e6ccb 1
+docs/Model/TestCaseListResponseAllOfResult.md
+  s_69e611107e341c::t_cb36f44e48d7a1 1
+docs/Model/TestCaseParameter.md
+  s_69e611107e341c::t_d2a3f9e544e1a7 1
+docs/Model/TestCaseParameterBase.md
+  s_69e611107e341c::t_6d8d0ff590595d 1
+docs/Model/TestCaseParameterGroup.md
+  s_69e611107e341c::t_a7ad4abf695a29 1
+docs/Model/TestCaseParameterSingle.md
+  s_69e611107e341c::t_06289ef1de32f9 1
+docs/Model/TestCaseParametercreate.md
+  s_69e611107e341c::t_4b439076d7e9ab 1
+docs/Model/TestCaseParams.md
+  s_69e611107e341c::t_8cf7ea9f24ad3f 1
+docs/Model/TestCaseQuery.md
+  s_69e611107e341c::t_fbf414e99e7f11 1
+docs/Model/TestCaseResponse.md
+  s_69e611107e341c::t_b34fec9cb8ffea 1
+docs/Model/TestCaseUpdate.md
+  s_69e611107e341c::t_3ce3f12908957d 1
+docs/Model/TestCasebulk.md
+  s_69e611107e341c::t_3d7386b0281159 1
+docs/Model/TestCasebulkCasesInner.md
+  s_69e611107e341c::t_6e49ed8aff15d0 1
+docs/Model/TestStep.md
+  s_69e611107e341c::t_391a7135ac2b57 1
+docs/Model/TestStepCreate.md
+  s_69e611107e341c::t_334b3384239bcf 1
+docs/Model/TestStepResult.md
+  s_69e611107e341c::t_7d88925a74ed40 1
+docs/Model/TestStepResultCreate.md
+  s_69e611107e341c::t_04683c936843e6 1
+docs/Model/User.md
+  s_69e611107e341c::t_e4b0cefb2d4841 1
+docs/Model/UserListResponse.md
+  s_69e611107e341c::t_feacaeacc779e8 1
+docs/Model/UserListResponseAllOfResult.md
+  s_69e611107e341c::t_7ac71c8a91424e 1
+docs/Model/UserResponse.md
+  s_69e611107e341c::t_6de1691b98c77a 1
+docs/Model/UuidResponse.md
+  s_69e611107e341c::t_49e921b43c1155 1
+docs/Model/UuidResponseAllOfResult.md
+  s_69e611107e341c::t_46df223c615ac0 1
+src/Api/AttachmentsApi.php
+  s_69e611107e341c::t_d83cd351b71537 20,37,177,181-182,184,299-307,355,386-390,463,467-468,470,585-593,641,672-676,751,755-756,758,875-883,980-984,1059,1063-1064,1066,1183-1191,1247,1288-1292,1353-1367
+src/Api/AuthorsApi.php
+  s_69e611107e341c::t_5a29d444bb9a4a 20,37,171,175-176,178,293-301,349,380-384,463,467-468,470,591-599,718-722,783-797
+src/Api/CasesApi.php
+  s_69e611107e341c::t_e5168247688e6b 20,37,191,195-196,198,315-323,385,402-406,427-431,506,510-511,513,630-638,700,717-721,742-746,821,825-826,828,945-953,1015,1032-1036,1057-1061,1136,1140-1141,1143,1260-1268,1330,1347-1351,1372-1376,1451,1455-1456,1458,1575-1583,1645,1653,1684-1688,1765,1769-1770,1772,1891-1899,1972,1980,2011-2015,2116,2120-2121,2123,2266-2274,2494,2525-2529,2606,2610-2611,2613,2732-2740,2810,2818,2835-2839,2860-2864,2925-2939
+src/Api/ConfigurationsApi.php
+  s_69e611107e341c::t_482b1adfee2cfe 20,37,176,180-181,183,300-308,370,387-391,412-416,491,495-496,498,615-623,685,702-706,727-731,804,808-809,811,926-934,988,1019-1023,1084-1098
+src/Api/CustomFieldsApi.php
+  s_69e611107e341c::t_2eb0240b5540d8 20,37,180,184-185,187,302-310,367-371,392-396,469,473-474,476,591-599,647,678-682,755,759-760,762,877-885,933,964-968,1047,1051-1052,1054,1175-1183,1302-1306,1381,1385-1386,1388,1505-1513,1569,1586-1590,1611-1615,1676-1690
+src/Api/DefectsApi.php
+  s_69e611107e341c::t_1c04f6e659f6c0 20,37,188,192-193,195,312-320,382,399-403,424-428,503,507-508,510,627-635,697,705,736-740,815,819-820,822,939-947,1009,1017,1048-1052,1131,1135-1136,1138,1259-1267,1366,1397-1401,1476,1480-1481,1483,1600-1608,1670,1678,1709-1713,1790,1794-1795,1797,1916-1924,1994,2002,2019-2023,2044-2048,2125,2129-2130,2132,2251-2259,2329,2337,2354-2358,2379-2383,2444-2458
+src/Api/EnvironmentsApi.php
+  s_69e611107e341c::t_afbf8c582aaf62 20,37,182,186-187,189,306-314,376,393-397,418-422,497,501-502,504,621-629,691,699,730-734,809,813-814,816,933-941,1003,1011,1042-1046,1127,1131-1132,1134,1257-1265,1375,1406-1410,1487,1491-1492,1494,1613-1621,1691,1699,1716-1720,1741-1745,1806-1820
+src/Api/MilestonesApi.php
+  s_69e611107e341c::t_d9165b24c90621 20,37,182,186-187,189,306-314,376,393-397,418-422,497,501-502,504,621-629,691,699,730-734,809,813-814,816,933-941,1003,1011,1042-1046,1125,1129-1130,1132,1253-1261,1360,1391-1395,1472,1476-1477,1479,1598-1606,1676,1684,1701-1705,1726-1730,1791-1805
+src/Api/PlansApi.php
+  s_69e611107e341c::t_4b967d1d8a6201 20,37,182,186-187,189,306-314,376,393-397,418-422,497,501-502,504,621-629,691,699,730-734,809,813-814,816,933-941,1003,1011,1042-1046,1123,1127-1128,1130,1249-1257,1345,1376-1380,1457,1461-1462,1464,1583-1591,1661,1669,1686-1690,1711-1715,1776-1790
+src/Api/ProjectsApi.php
+  s_69e611107e341c::t_04a99c6c3baf41 20,37,183,187-188,190,305-313,370-374,395-399,472,476-477,479,594-602,656,687-691,764,768-769,771,886-894,948,979-983,1058,1062-1063,1065,1182-1190,1287-1291,1366,1370-1371,1373,1490-1498,1560,1577-1581,1602-1606,1681,1685-1686,1688,1805-1813,1875,1892-1896,1917-1921,1982-1996
+src/Api/ResultsApi.php
+  s_69e611107e341c::t_357d00a93045f6 20,37,187,191-192,194,313-321,391,399,416-420,441-445,522,526-527,529,648-656,726,734,751-755,776-780,857,861-862,864,983-991,1061,1069,1077,1108-1112,1187,1191-1192,1194,1311-1319,1381,1389,1420-1424,1515,1519-1520,1522,1655-1663,1828,1859-1863,1942,1946-1947,1949,2070-2078,2156,2164,2172,2189-2193,2214-2218,2279-2293
+src/Api/ReviewsApi.php
+  s_69e611107e341c::t_5627109734c45b 20,37,185,189-190,192,309-317,379,396-400,421-425,500,504-505,507,624-632,694,711-715,736-740,815,819-820,822,939-947,1009,1017,1048-1052,1127,1131-1132,1134,1251-1259,1321,1329,1360-1364,1453,1457-1458,1460,1591-1599,1753,1784-1788,1865,1869-1870,1872,1991-1999,2069,2077,2094-2098,2119-2123,2184-2198
+src/Api/RunsApi.php
+  s_69e611107e341c::t_1a4ea1578f5f0e 20,37,161,180,191,195-196,198,213,235,244,292,315-323,385,393,424-428,503,507-508,510,627-635,697,714-718,739-743,818,822-823,825,942-950,1012,1020,1051-1055,1132,1136-1137,1139,1258-1266,1339,1347,1378-1382,1473,1477-1478,1480,1613-1621,1786,1817-1821,1895,1899-1900,1902,1970-1978,2040,2057-2061,2082-2086,2163,2167-2168,2170,2289-2297,2367,2375,2392-2396,2417-2421,2498,2502-2503,2505,2624-2632,2702,2710,2727-2731,2752-2756,2817-2831
+src/Api/SearchApi.php
+  s_69e611107e341c::t_2923dc8320e5f1 20,37,172,176-177,179,298-306,426-430,491-505
+src/Api/SharedParametersApi.php
+  s_69e611107e341c::t_41f228f2524232 20,37,180,184-185,187,302-310,367-371,392-396,440,458,469,473-474,476,491,513,522,568,591-599,647,678-682,755,759-760,762,877-885,933,964-968,1049,1053-1054,1056,1179-1187,1317-1321,1366,1385,1396,1400-1401,1403,1418,1440,1449,1497,1520-1528,1584,1601-1605,1626-1630,1691-1705
+src/Api/SharedStepsApi.php
+  s_69e611107e341c::t_596ac0acf8e490 20,37,182,186-187,189,306-314,376,393-397,418-422,497,501-502,504,621-629,691,699,730-734,809,813-814,816,933-941,1003,1011,1042-1046,1125,1129-1130,1132,1253-1261,1360,1391-1395,1472,1476-1477,1479,1598-1606,1676,1684,1701-1705,1726-1730,1791-1805
+src/Api/SuitesApi.php
+  s_69e611107e341c::t_039b9b5d30ed82 20,37,182,186-187,189,306-314,376,393-397,418-422,499,503-504,506,625-633,697,705,722-726,747-751,826,830-831,833,950-958,1020,1028,1059-1063,1142,1146-1147,1149,1270-1278,1377,1408-1412,1489,1493-1494,1496,1615-1623,1693,1701,1718-1722,1743-1747,1808-1822
+src/Api/SystemFieldsApi.php
+  s_69e611107e341c::t_8440f04c82c308 20,37,166,170-171,173,286-294,357-361,422-436
+src/Api/UsersApi.php
+  s_69e611107e341c::t_414c2e6b47a799 20,37,171,175-176,178,293-301,349,380-384,459,463-464,466,583-591,688-692,753-767
+src/ApiException.php
+  s_69e611107e341c::t_e1be3d41d7d43c 20
+src/FormDataProcessor.php
+  s_69e611107e341c::t_646ee296c468a2 20
+src/HeaderSelector.php
+  s_69e611107e341c::t_bd4542b5c90d56 20
+src/Model/Attachment.php
+  s_69e611107e341c::t_005d7171bcef1e 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/AttachmentGet.php
+  s_69e611107e341c::t_f7b0274621de2b 21,49-52,56-59,71-76,88-91,103-106,294-301
+src/Model/AttachmentHash.php
+  s_69e611107e341c::t_7caadb0a54a8b7 21,49-52,56-59,69-74,84-87,97-100,280-287
+src/Model/AttachmentListResponse.php
+  s_69e611107e341c::t_e7de31f7a0ced5 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/AttachmentListResponseAllOfResult.php
+  s_69e611107e341c::t_7237cf172837d0 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/AttachmentResponse.php
+  s_69e611107e341c::t_bc11b392e9d64d 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/AttachmentUploadsResponse.php
+  s_69e611107e341c::t_da0df90e564d2b 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/Attachmentupload.php
+  s_69e611107e341c::t_15ccc68fa1e03e 21,49-52,56-59,70-75,86-89,100-103,287-294
+src/Model/Author.php
+  s_69e611107e341c::t_3a6792b7c3d4e3 21,49-52,56-59,72-77,90-93,106-109,301-308
+src/Model/AuthorListResponse.php
+  s_69e611107e341c::t_34c6d91ab6d411 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/AuthorListResponseAllOfResult.php
+  s_69e611107e341c::t_3fb40f36dc2876 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/AuthorResponse.php
+  s_69e611107e341c::t_cb7f21ba8c43cc 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/BaseResponse.php
+  s_69e611107e341c::t_2c8e8d62933dec 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/Bulk200Response.php
+  s_69e611107e341c::t_29aa069bf2da15 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/Bulk200ResponseAllOfResult.php
+  s_69e611107e341c::t_1bbb2051849b5b 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/ConfigurationCreate.php
+  s_69e611107e341c::t_cab9779ec3652a 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ConfigurationGroup.php
+  s_69e611107e341c::t_cedce919544243 21,49-52,56-59,67-72,80-83,91-94,266-273
+src/Model/ConfigurationGroupCreate.php
+  s_69e611107e341c::t_d5827f048e36cf 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/ConfigurationListResponse.php
+  s_69e611107e341c::t_a7f2a995f712c8 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ConfigurationListResponseAllOfResult.php
+  s_69e611107e341c::t_14cc5d182d62ec 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/CustomField.php
+  s_69e611107e341c::t_2784e27a7545bd 21,49-52,56-59,80-85,106-109,130-133,357-364
+src/Model/CustomFieldCreate.php
+  s_69e611107e341c::t_11a06561b3d508 21,49-52,56-59,75-80,96-99,115-118,322-329
+src/Model/CustomFieldCreateValueInner.php
+  s_69e611107e341c::t_66412aca7a7141 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/CustomFieldListResponse.php
+  s_69e611107e341c::t_fb7d3ad92b4232 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/CustomFieldResponse.php
+  s_69e611107e341c::t_80253ff3ca5b45 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/CustomFieldUpdate.php
+  s_69e611107e341c::t_4927c1748600f4 21,49-52,56-59,74-79,94-97,112-115,315-322
+src/Model/CustomFieldValue.php
+  s_69e611107e341c::t_9aaecc8a098302 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/CustomFieldsResponse.php
+  s_69e611107e341c::t_713460facf990d 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/CustomFieldsResponseAllOfResult.php
+  s_69e611107e341c::t_63c6f0352dc682 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/Defect.php
+  s_69e611107e341c::t_9dd891a9b36790 21,49-52,56-59,83-88,112-115,139-142,378-385
+src/Model/DefectCreate.php
+  s_69e611107e341c::t_b3f69e5988614d 21,49-52,56-59,71-76,88-91,103-106,294-301
+src/Model/DefectListResponse.php
+  s_69e611107e341c::t_9a688dbdec8f85 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/DefectListResponseAllOfResult.php
+  s_69e611107e341c::t_5414cd103b11c8 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/DefectQuery.php
+  s_69e611107e341c::t_27f510f4b178e4 21,49-52,56-59,80-85,106-109,130-133,357-364
+src/Model/DefectResponse.php
+  s_69e611107e341c::t_6290409422010c 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/DefectStatus.php
+  s_69e611107e341c::t_5fe4eff4a9acf8 21,49-52,56-59,65-70,76-79,85-88,269-276
+src/Model/DefectUpdate.php
+  s_69e611107e341c::t_4a3c3140bf7730 21,49-52,56-59,71-76,88-91,103-106,294-301
+src/Model/Environment.php
+  s_69e611107e341c::t_8c0c89e517b62e 21,49-52,56-59,69-74,84-87,97-100,280-287
+src/Model/EnvironmentCreate.php
+  s_69e611107e341c::t_c9908109fdcad9 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/EnvironmentListResponse.php
+  s_69e611107e341c::t_28092fffaa2c72 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/EnvironmentListResponseAllOfResult.php
+  s_69e611107e341c::t_95abd285db8325 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/EnvironmentResponse.php
+  s_69e611107e341c::t_3f3149d52f8aba 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/EnvironmentUpdate.php
+  s_69e611107e341c::t_999f2082291ed1 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/ExternalIssue.php
+  s_69e611107e341c::t_deb1478763f322 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ExternalIssueIssuesInner.php
+  s_69e611107e341c::t_d8bf4c84318535 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/HashResponse.php
+  s_69e611107e341c::t_1f7896c914aabc 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/HashResponseAllOfResult.php
+  s_69e611107e341c::t_811d4ecc7dd50f 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/IdResponse.php
+  s_69e611107e341c::t_b52ce25160244d 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/IdResponseAllOfResult.php
+  s_69e611107e341c::t_cb0a2bb303b945 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/Milestone.php
+  s_69e611107e341c::t_90596c60962151 21,49-52,56-59,73-78,92-95,109-112,323-330
+src/Model/MilestoneCreate.php
+  s_69e611107e341c::t_14f3defc0020c6 21,49-52,56-59,68-73,82-85,94-97,288-295
+src/Model/MilestoneListResponse.php
+  s_69e611107e341c::t_6041e76912ffd0 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/MilestoneListResponseAllOfResult.php
+  s_69e611107e341c::t_1f5a3e32ec33ee 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/MilestoneResponse.php
+  s_69e611107e341c::t_4a918b3bff4dac 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/MilestoneUpdate.php
+  s_69e611107e341c::t_d8e03590774db4 21,49-52,56-59,67-72,80-83,91-94,281-288
+src/Model/ModelInterface.php
+  s_69e611107e341c::t_16685c0d5dba7f 21
+src/Model/ParameterGroup.php
+  s_69e611107e341c::t_4046e212b03775 21,50-53,57-60,66-71,77-80,86-89,253-260
+src/Model/ParameterShared.php
+  s_69e611107e341c::t_ed22d447d6e33c 21,50-53,57-60,66-71,77-80,86-89,253-260
+src/Model/ParameterSingle.php
+  s_69e611107e341c::t_009bafcac25f12 21,50-53,57-60,67-72,79-82,89-92,260-267
+src/Model/Plan.php
+  s_69e611107e341c::t_fbfef7ec739c55 21,49-52,56-59,72-77,90-93,106-109,301-308
+src/Model/PlanCreate.php
+  s_69e611107e341c::t_c0765e5ff8b181 21,49-52,56-59,67-72,80-83,91-94,266-273
+src/Model/PlanDetailed.php
+  s_69e611107e341c::t_e3e557bdbca638 21,49-52,56-59,74-79,94-97,112-115,315-322
+src/Model/PlanDetailedAllOfCases.php
+  s_69e611107e341c::t_641d850bd95e41 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/PlanListResponse.php
+  s_69e611107e341c::t_7f8206e51dea45 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/PlanListResponseAllOfResult.php
+  s_69e611107e341c::t_76fb90530cfc6b 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/PlanQuery.php
+  s_69e611107e341c::t_630c640174d820 21,49-52,56-59,71-76,88-91,103-106,294-301
+src/Model/PlanResponse.php
+  s_69e611107e341c::t_163a04e34c3729 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/PlanUpdate.php
+  s_69e611107e341c::t_8b9d8c2e3e8ea7 21,49-52,56-59,67-72,80-83,91-94,266-273
+src/Model/Project.php
+  s_69e611107e341c::t_8278f4585640da 21,49-52,56-59,67-72,80-83,91-94,266-273
+src/Model/ProjectAccess.php
+  s_69e611107e341c::t_d49e4ccc7d646f 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/ProjectCodeResponse.php
+  s_69e611107e341c::t_67945e4bbd7d2a 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ProjectCodeResponseAllOfResult.php
+  s_69e611107e341c::t_92231e545a6e4e 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/ProjectCounts.php
+  s_69e611107e341c::t_3e867441e980f6 21,49-52,56-59,69-74,84-87,97-100,280-287
+src/Model/ProjectCountsDefects.php
+  s_69e611107e341c::t_e038d5da9e4d23 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ProjectCountsRuns.php
+  s_69e611107e341c::t_bd8da294a4eee5 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ProjectCreate.php
+  s_69e611107e341c::t_da5c835faf88b1 21,49-52,56-59,70-75,86-89,100-103,304-311
+src/Model/ProjectListResponse.php
+  s_69e611107e341c::t_b1a1da9045ea5e 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ProjectListResponseAllOfResult.php
+  s_69e611107e341c::t_2055f5900e9b0b 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/ProjectResponse.php
+  s_69e611107e341c::t_b9da1dd298cb86 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/QqlDefect.php
+  s_69e611107e341c::t_7bced9e0e2bf58 21,49-52,56-59,80-85,106-109,130-133,357-364
+src/Model/QqlPlan.php
+  s_69e611107e341c::t_850d99a872eab2 21,49-52,56-59,71-76,88-91,103-106,294-301
+src/Model/QqlTestCase.php
+  s_69e611107e341c::t_6f9cff4905c7b0 21,49-52,56-59,92-97,130-133,166-169,456-463
+src/Model/QqlTestCaseParams.php
+  s_69e611107e341c::t_ecc4a3be1a70b7 21,49-52,56-59,65-70,76-79,85-88,251-258
+src/Model/Requirement.php
+  s_69e611107e341c::t_e17eb19b4896eb 21,49-52,56-59,74-79,94-97,112-115,359-366
+src/Model/RequirementQuery.php
+  s_69e611107e341c::t_42433dc03996e6 21,49-52,56-59,74-79,94-97,112-115,359-366
+src/Model/Response.php
+  s_69e611107e341c::t_39c9935bec22b5 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/Result.php
+  s_69e611107e341c::t_0ba40035418266 21,49-52,56-59,76-81,98-101,118-121,329-336
+src/Model/ResultCreate.php
+  s_69e611107e341c::t_d8fb456614ac9d 21,49-52,56-59,78-83,102-105,124-127,343-350
+src/Model/ResultCreateBulk.php
+  s_69e611107e341c::t_77fe16de027de0 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/ResultCreateCase.php
+  s_69e611107e341c::t_99b846ffbc1048 21,50-53,57-60,73-78,91-94,107-110,302-309
+src/Model/ResultCreateResponse.php
+  s_69e611107e341c::t_6d2670eb3ecdda 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ResultCreateResponseAllOfResult.php
+  s_69e611107e341c::t_ade552779b2c99 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ResultListResponse.php
+  s_69e611107e341c::t_491a385655154e 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ResultListResponseAllOfResult.php
+  s_69e611107e341c::t_1c71b5bd9c0284 21,49-52,56-59,68-73,82-85,94-97,273-280,327,354,381
+src/Model/ResultQuery.php
+  s_69e611107e341c::t_929d2a36615828 21,49-52,56-59,76-81,98-101,118-121,329-336
+src/Model/ResultResponse.php
+  s_69e611107e341c::t_7d0250eb7a27c9 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ResultUpdate.php
+  s_69e611107e341c::t_ab597c47ae7b0b 21,49-52,56-59,71-76,88-91,103-106,315-322
+src/Model/Review.php
+  s_69e611107e341c::t_720ebb579a1d69 21,49-52,56-59,73-78,92-95,109-112,340-347
+src/Model/ReviewBulk.php
+  s_69e611107e341c::t_8d1c6d11985a45 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/ReviewBulkResponse.php
+  s_69e611107e341c::t_c2d5659b91255b 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ReviewBulkResponseAllOfResult.php
+  s_69e611107e341c::t_dd354568cbbde4 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/ReviewBulkResponseAllOfResultItems.php
+  s_69e611107e341c::t_36a8d3d2905a8b 21,49-52,56-59,67-72,80-83,91-94,266-273
+src/Model/ReviewCaseData.php
+  s_69e611107e341c::t_14d6a24377d0c9 21,50-53,57-60,87-92,119-122,149-152,415-422
+src/Model/ReviewCreate.php
+  s_69e611107e341c::t_921f63e8fd698f 21,49-52,56-59,67-72,80-83,91-94,266-273
+src/Model/ReviewDetailed.php
+  s_69e611107e341c::t_a05f34fedfc914 21,49-52,56-59,74-79,94-97,112-115,347-354
+src/Model/ReviewListResponse.php
+  s_69e611107e341c::t_2364745a9c6d99 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ReviewListResponseAllOfResult.php
+  s_69e611107e341c::t_372ccebc723a24 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/ReviewProposedCase.php
+  s_69e611107e341c::t_093cbcb7bcba82 21,50-53,57-60,87-92,119-122,149-152,415-422
+src/Model/ReviewProposedStep.php
+  s_69e611107e341c::t_fbdd83d142e812 21,49-52,56-59,71-76,88-91,103-106,294-301
+src/Model/ReviewResponse.php
+  s_69e611107e341c::t_1a091d0f6f56a8 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/ReviewReviewersInner.php
+  s_69e611107e341c::t_242fd6ebc9fba2 21,49-52,56-59,66-71,78-81,88-91,276-283
+src/Model/ReviewStepData.php
+  s_69e611107e341c::t_cb1180e0ee8510 21,50-53,57-60,72-77,89-92,104-107,295-302
+src/Model/ReviewUpdate.php
+  s_69e611107e341c::t_8e58b357be45b0 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/Run.php
+  s_69e611107e341c::t_c7e4c963889d7e 21,49-52,56-59,84-89,114-117,142-145,385-392
+src/Model/RunCompleteResponse.php
+  s_69e611107e341c::t_3ded86dd076192 3,21,36,44,49-53,56-59,62,66-71,78-81,88-91,259-266,330,340
+src/Model/RunCompleteResponseAllOfResult.php
+  s_69e611107e341c::t_dbb5cf879f6861 3,21,27,30,32-33,36,38-42,44,46-353,355-356,358-362,364,366,370-374,376-377,379,383-388,390,392-396,400-404,406,408,412-416,418-419,421,425-427,429,431-434,438-440,442,444,447-448
+src/Model/RunCreate.php
+  s_69e611107e341c::t_1472d7ec6e13b7 21,49-52,56-59,81-86,108-111,133-136,364-371
+src/Model/RunCreateCloudRunConfig.php
+  s_69e611107e341c::t_4ea2d6418572e7 21,50-53,57-60,66-71,77-80,86-89,270-277
+src/Model/RunEnvironment.php
+  s_69e611107e341c::t_d15d94cf00ad66 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/RunExternalIssue.php
+  s_69e611107e341c::t_ad2a466970f12f 21,49-52,56-59,67-72,80-83,91-94,266-273
+src/Model/RunListResponse.php
+  s_69e611107e341c::t_fdded8eca447d6 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/RunListResponseAllOfResult.php
+  s_69e611107e341c::t_1bc77356ee3e71 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/RunMilestone.php
+  s_69e611107e341c::t_7e47e31f740f7f 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/RunPublic.php
+  s_69e611107e341c::t_b5f0c3e2470cc1 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/RunPublicResponse.php
+  s_69e611107e341c::t_4264011b7ff256 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/RunPublicResponseAllOfResult.php
+  s_69e611107e341c::t_12415a2044fef2 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/RunQuery.php
+  s_69e611107e341c::t_8ce29fa1c32444 21,49-52,56-59,82-87,110-113,136-139,371-378
+src/Model/RunResponse.php
+  s_69e611107e341c::t_dd6ef99a181938 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/RunStats.php
+  s_69e611107e341c::t_2f4d7902c62490 21,49-52,56-59,74-79,94-97,112-115,315-322
+src/Model/RunexternalIssues.php
+  s_69e611107e341c::t_76a7ad6f669a5c 21,49-52,56-59,66-71,78-81,88-91,274-281
+src/Model/RunexternalIssuesLinksInner.php
+  s_69e611107e341c::t_5bc3e553a39dd0 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/Runupdate.php
+  s_69e611107e341c::t_b5491cbb7911c0 21,49-52,56-59,72-77,90-93,106-109,301-308
+src/Model/SearchResponse.php
+  s_69e611107e341c::t_af4655775ac5f6 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/SearchResponseAllOfResult.php
+  s_69e611107e341c::t_1b0a60d558ed9f 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/SearchResponseAllOfResultEntities.php
+  s_69e611107e341c::t_7f1d9b92ed4603 21,49-52,56-59,118-123,182-185,244-247,638-645
+src/Model/SharedParameter.php
+  s_69e611107e341c::t_4b29a46dba60e5 21,49-52,56-59,70-75,86-89,100-103,302-309
+src/Model/SharedParameterCreate.php
+  s_69e611107e341c::t_4081fefc33e72c 21,49-52,56-59,69-74,84-87,97-100,295-302
+src/Model/SharedParameterListResponse.php
+  s_69e611107e341c::t_274860be9da39d 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/SharedParameterListResponseAllOfResult.php
+  s_69e611107e341c::t_25a14aab3662b8 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/SharedParameterParameter.php
+  s_69e611107e341c::t_80a3183c039ba2 21,49-52,56-59,65-70,76-79,85-88,251-258
+src/Model/SharedParameterResponse.php
+  s_69e611107e341c::t_adf6a272ad4971 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/SharedParameterUpdate.php
+  s_69e611107e341c::t_b9efaac04268ce 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/SharedStep.php
+  s_69e611107e341c::t_00ca2c9452f980 21,49-52,56-59,76-81,98-101,118-121,329-336
+src/Model/SharedStepContent.php
+  s_69e611107e341c::t_9477a436c5a659 21,49-52,56-59,70-75,86-89,100-103,287-294
+src/Model/SharedStepContentCreate.php
+  s_69e611107e341c::t_bee26ac03a85ed 21,49-52,56-59,70-75,86-89,100-103,287-294
+src/Model/SharedStepCreate.php
+  s_69e611107e341c::t_b29211aaf0f5f9 21,49-52,56-59,69-74,84-87,97-100,280-287
+src/Model/SharedStepListResponse.php
+  s_69e611107e341c::t_799e77bea1ef4f 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/SharedStepListResponseAllOfResult.php
+  s_69e611107e341c::t_ef736e21179ebc 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/SharedStepResponse.php
+  s_69e611107e341c::t_b879704bfc01e7 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/SharedStepUpdate.php
+  s_69e611107e341c::t_269f43c5acef55 21,49-52,56-59,69-74,84-87,97-100,280-287
+src/Model/Suite.php
+  s_69e611107e341c::t_7909a725c57f82 21,49-52,56-59,75-80,96-99,115-118,322-329
+src/Model/SuiteCreate.php
+  s_69e611107e341c::t_f98d61e9f7fab9 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/SuiteDelete.php
+  s_69e611107e341c::t_1ddc54525d4f96 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/SuiteListResponse.php
+  s_69e611107e341c::t_9aa2c92597170a 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/SuiteListResponseAllOfResult.php
+  s_69e611107e341c::t_9e880d6f9b1ac2 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/SuiteResponse.php
+  s_69e611107e341c::t_2761e6a90bacaa 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/SuiteUpdate.php
+  s_69e611107e341c::t_ce0fb5d34a946e 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/SystemField.php
+  s_69e611107e341c::t_c68b82c178f076 21,49-52,56-59,71-76,88-91,103-106,294-301
+src/Model/SystemFieldListResponse.php
+  s_69e611107e341c::t_cdc5cfd9897364 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/SystemFieldOption.php
+  s_69e611107e341c::t_eeb1d64df98793 21,49-52,56-59,71-76,88-91,103-106,294-301
+src/Model/TagValue.php
+  s_69e611107e341c::t_ccb65ef351ee84 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/TestCase.php
+  s_69e611107e341c::t_fd7f3c78edf2eb 21,49-52,56-59,97-102,140-143,181-184,491-498
+src/Model/TestCaseCreate.php
+  s_69e611107e341c::t_2e583e796421ce 21,49-52,56-59,89-94,124-127,157-160,435-442
+src/Model/TestCaseExternalIssues.php
+  s_69e611107e341c::t_f1ab66a818e7b8 21,49-52,56-59,66-71,78-81,88-91,274-281
+src/Model/TestCaseExternalIssuesLinksInner.php
+  s_69e611107e341c::t_684e73fe58baed 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/TestCaseListResponse.php
+  s_69e611107e341c::t_1a97725d257e8e 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/TestCaseListResponseAllOfResult.php
+  s_69e611107e341c::t_e753a1e3f4832a 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/TestCaseParameter.php
+  s_69e611107e341c::t_f111f21281175f 21,49-52,56-59,68-73,82-85,94-97,288-295
+src/Model/TestCaseParameterBase.php
+  s_69e611107e341c::t_2df1571db4e904 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/TestCaseParameterGroup.php
+  s_69e611107e341c::t_61be080f73ca07 21,49-52,56-59,67-72,80-83,91-94,279-286
+src/Model/TestCaseParameterSingle.php
+  s_69e611107e341c::t_0293c1ca2d4ddb 21,49-52,56-59,67-72,80-83,91-94,279-286
+src/Model/TestCaseParametercreate.php
+  s_69e611107e341c::t_69d9f361403caa 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/TestCaseParams.php
+  s_69e611107e341c::t_36f63998033a8e 21,50-53,57-60,66-71,77-80,86-89,252-259
+src/Model/TestCaseQuery.php
+  s_69e611107e341c::t_4739e5ac0d0259 21,49-52,56-59,92-97,130-133,166-169,456-463
+src/Model/TestCaseResponse.php
+  s_69e611107e341c::t_e78321047df597 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/TestCaseUpdate.php
+  s_69e611107e341c::t_78e553b356d910 21,49-52,56-59,87-92,120-123,151-154,421-428
+src/Model/TestCasebulk.php
+  s_69e611107e341c::t_d5a1e974f10c5a 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/Model/TestCasebulkCasesInner.php
+  s_69e611107e341c::t_3120d0e2f17745 21,49-52,56-59,90-95,126-129,160-163,442-449
+src/Model/TestStep.php
+  s_69e611107e341c::t_f59188a1f7255a 21,49-52,56-59,73-78,92-95,109-112,308-315
+src/Model/TestStepCreate.php
+  s_69e611107e341c::t_a40707a856a94f 21,50-53,57-60,73-78,91-94,107-110,302-309
+src/Model/TestStepResult.php
+  s_69e611107e341c::t_613b1cabebdcac 21,49-52,56-59,72-77,90-93,106-109,301-308
+src/Model/TestStepResultCreate.php
+  s_69e611107e341c::t_28f7dff74003ca 21,49-52,56-59,72-77,90-93,106-109,320-327
+src/Model/User.php
+  s_69e611107e341c::t_af92319af2d2ef 21,49-52,56-59,69-74,84-87,97-100,280-287
+src/Model/UserListResponse.php
+  s_69e611107e341c::t_e0283861be5746 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/UserListResponseAllOfResult.php
+  s_69e611107e341c::t_8ed40b8e21da88 21,49-52,56-59,68-73,82-85,94-97,273-280
+src/Model/UserResponse.php
+  s_69e611107e341c::t_f4fd577f21512b 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/UuidResponse.php
+  s_69e611107e341c::t_74d51f0b682d5a 21,49-52,56-59,66-71,78-81,88-91,259-266
+src/Model/UuidResponseAllOfResult.php
+  s_69e611107e341c::t_f48944219f5029 21,49-52,56-59,65-70,76-79,85-88,252-259
+src/ObjectSerializer.php
+  s_69e611107e341c::t_fb73f7f94e95b7 21,107,111,143-145,173,178,184-186,195,200,204,232-235,244-245,255-257,260,505,544-557
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e1def7c842b434047b11b2666c3df013a0b86a86",
+  "prompts": {},
+  "sessions": {
+    "s_69e611107e341c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "684901a6-9097-4079-8bdc-034987089df7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Dmitrii Gridnev <dgridnev@qase.io>"
+    }
+  }
+}
