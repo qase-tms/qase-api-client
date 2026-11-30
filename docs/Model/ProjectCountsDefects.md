@@ -1,4 +1,4 @@
-# # ProjectCountsDefects
+# ProjectCountsDefects
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # AttachmentListResponse
+# AttachmentListResponse
 
 ## Properties
 

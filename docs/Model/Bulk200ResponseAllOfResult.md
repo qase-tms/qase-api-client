@@ -1,4 +1,4 @@
-# # Bulk200ResponseAllOfResult
+# Bulk200ResponseAllOfResult
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # ReviewProposedCase
+# ReviewProposedCase
 
 ## Properties
 

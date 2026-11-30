@@ -1,4 +1,4 @@
-# # SharedStepUpdate
+# SharedStepUpdate
 
 ## Properties
 

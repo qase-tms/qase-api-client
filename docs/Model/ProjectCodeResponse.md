@@ -1,4 +1,4 @@
-# # ProjectCodeResponse
+# ProjectCodeResponse
 
 ## Properties
 

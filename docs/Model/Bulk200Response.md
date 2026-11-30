@@ -1,4 +1,4 @@
-# # Bulk200Response
+# Bulk200Response
 
 ## Properties
 

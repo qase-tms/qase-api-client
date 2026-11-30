@@ -1,4 +1,4 @@
-# # ConfigurationCreate
+# ConfigurationCreate
 
 ## Properties
 

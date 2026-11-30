@@ -1,4 +1,4 @@
-# # Defect
+# Defect
 
 ## Properties
 

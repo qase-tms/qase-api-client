@@ -1,4 +1,4 @@
-# # ConfigurationListResponseAllOfResult
+# ConfigurationListResponseAllOfResult
 
 ## Properties
 

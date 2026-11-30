@@ -1,4 +1,4 @@
-# # ConfigurationGroupCreate
+# ConfigurationGroupCreate
 
 ## Properties
 

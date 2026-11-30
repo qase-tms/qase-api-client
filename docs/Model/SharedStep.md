@@ -1,4 +1,4 @@
-# # SharedStep
+# SharedStep
 
 ## Properties
 

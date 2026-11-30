@@ -1,4 +1,4 @@
-# # ParameterGroup
+# ParameterGroup
 
 ## Properties
 

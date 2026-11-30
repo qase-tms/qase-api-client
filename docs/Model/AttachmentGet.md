@@ -1,4 +1,4 @@
-# # AttachmentGet
+# AttachmentGet
 
 ## Properties
 

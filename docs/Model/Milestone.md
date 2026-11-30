@@ -1,4 +1,4 @@
-# # Milestone
+# Milestone
 
 ## Properties
 

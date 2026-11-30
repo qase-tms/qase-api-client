@@ -1,4 +1,4 @@
-# # RequirementQuery
+# RequirementQuery
 
 ## Properties
 

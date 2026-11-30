@@ -1,4 +1,4 @@
-# # PlanQuery
+# PlanQuery
 
 ## Properties
 

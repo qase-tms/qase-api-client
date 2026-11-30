@@ -1,4 +1,4 @@
-# # AttachmentUploadsResponse
+# AttachmentUploadsResponse
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # ReviewListResponseAllOfResult
+# ReviewListResponseAllOfResult
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # Suite
+# Suite
 
 ## Properties
 

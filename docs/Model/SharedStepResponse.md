@@ -1,4 +1,4 @@
-# # SharedStepResponse
+# SharedStepResponse
 
 ## Properties
 

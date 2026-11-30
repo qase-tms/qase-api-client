@@ -1,4 +1,4 @@
-# # SharedParameterListResponseAllOfResult
+# SharedParameterListResponseAllOfResult
 
 ## Properties
 

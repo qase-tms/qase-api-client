@@ -1,4 +1,4 @@
-# # ResultQuery
+# ResultQuery
 
 ## Properties
 

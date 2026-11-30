@@ -1,4 +1,4 @@
-# # ReviewDetailed
+# ReviewDetailed
 
 ## Properties
 

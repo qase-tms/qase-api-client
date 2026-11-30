@@ -1,4 +1,4 @@
-# # ParameterSingle
+# ParameterSingle
 
 ## Properties
 

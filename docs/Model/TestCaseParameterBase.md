@@ -1,4 +1,4 @@
-# # TestCaseParameterBase
+# TestCaseParameterBase
 
 ## Properties
 

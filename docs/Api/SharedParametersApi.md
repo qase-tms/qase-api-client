@@ -76,7 +76,7 @@ try {
 ## `deleteSharedParameter()`
 
 ```php
-deleteSharedParameter($id): \Qase\APIClientV1\Model\UuidResponse1
+deleteSharedParameter($id): \Qase\APIClientV1\Model\UuidResponse
 ```
 
 Delete shared parameter
@@ -120,7 +120,7 @@ try {
 
 ### Return type
 
-[**\Qase\APIClientV1\Model\UuidResponse1**](../Model/UuidResponse1.md)
+[**\Qase\APIClientV1\Model\UuidResponse**](../Model/UuidResponse.md)
 
 ### Authorization
 
@@ -266,7 +266,7 @@ try {
 ## `updateSharedParameter()`
 
 ```php
-updateSharedParameter($id, $sharedParameterUpdate): \Qase\APIClientV1\Model\UuidResponse1
+updateSharedParameter($id, $sharedParameterUpdate): \Qase\APIClientV1\Model\UuidResponse
 ```
 
 Update shared parameter
@@ -310,7 +310,7 @@ try {
 
 ### Return type
 
-[**\Qase\APIClientV1\Model\UuidResponse1**](../Model/UuidResponse1.md)
+[**\Qase\APIClientV1\Model\UuidResponse**](../Model/UuidResponse.md)
 
 ### Authorization
 

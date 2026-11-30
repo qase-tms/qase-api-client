@@ -1,4 +1,4 @@
-# # AttachmentHash
+# AttachmentHash
 
 ## Properties
 

@@ -1,4 +1,4 @@
-# # IdResponseAllOfResult
+# IdResponseAllOfResult
 
 ## Properties
 

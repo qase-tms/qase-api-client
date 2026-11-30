@@ -1,4 +1,4 @@
-# # EnvironmentListResponseAllOfResult
+# EnvironmentListResponseAllOfResult
 
 ## Properties
 

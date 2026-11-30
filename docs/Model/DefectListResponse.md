@@ -1,4 +1,4 @@
-# # DefectListResponse
+# DefectListResponse
 
 ## Properties
 

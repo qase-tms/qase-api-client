@@ -1,4 +1,4 @@
-# # SystemFieldOption
+# SystemFieldOption
 
 ## Properties
 

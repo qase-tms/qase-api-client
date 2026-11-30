@@ -1,4 +1,4 @@
-# # TestCaseExternalIssues
+# TestCaseExternalIssues
 
 ## Properties
 

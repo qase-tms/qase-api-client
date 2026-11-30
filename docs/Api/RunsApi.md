@@ -19,12 +19,12 @@ All URIs are relative to https://api.qase.io/v1, except if the operation defines
 ## `completeRun()`
 
 ```php
-completeRun($code, $id): \Qase\APIClientV1\Model\BaseResponse
+completeRun($code, $id): \Qase\APIClientV1\Model\RunCompleteResponse
 ```
 
 Complete a specific run
 
-This method allows to complete a specific run.
+This method allows to complete a specific run.  `result.completion` is `pending_complete` while bulk results for the run are still in the queue: the run completes after the last of them. Otherwise it is the status of the finished run (`passed`, `failed`, `aborted`), the same value as `status_text` of the run.
 
 ### Example
 
@@ -65,7 +65,7 @@ try {
 
 ### Return type
 
-[**\Qase\APIClientV1\Model\BaseResponse**](../Model/BaseResponse.md)
+[**\Qase\APIClientV1\Model\RunCompleteResponse**](../Model/RunCompleteResponse.md)
 
 ### Authorization
 
