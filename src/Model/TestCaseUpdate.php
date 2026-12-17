@@ -68,6 +68,7 @@ class TestCaseUpdate implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => 'int',
         'layer' => 'int',
         'isFlaky' => 'int',
+        'isMuted' => 'bool',
         'suiteId' => 'int',
         'milestoneId' => 'int',
         'automation' => 'int',
@@ -101,6 +102,7 @@ class TestCaseUpdate implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => null,
         'layer' => null,
         'isFlaky' => null,
+        'isMuted' => null,
         'suiteId' => 'int64',
         'milestoneId' => 'int64',
         'automation' => null,
@@ -132,6 +134,7 @@ class TestCaseUpdate implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => false,
         'layer' => false,
         'isFlaky' => false,
+        'isMuted' => false,
         'suiteId' => false,
         'milestoneId' => false,
         'automation' => false,
@@ -243,6 +246,7 @@ class TestCaseUpdate implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => 'type',
         'layer' => 'layer',
         'isFlaky' => 'is_flaky',
+        'isMuted' => 'is_muted',
         'suiteId' => 'suite_id',
         'milestoneId' => 'milestone_id',
         'automation' => 'automation',
@@ -274,6 +278,7 @@ class TestCaseUpdate implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => 'setType',
         'layer' => 'setLayer',
         'isFlaky' => 'setIsFlaky',
+        'isMuted' => 'setIsMuted',
         'suiteId' => 'setSuiteId',
         'milestoneId' => 'setMilestoneId',
         'automation' => 'setAutomation',
@@ -305,6 +310,7 @@ class TestCaseUpdate implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => 'getType',
         'layer' => 'getLayer',
         'isFlaky' => 'getIsFlaky',
+        'isMuted' => 'getIsMuted',
         'suiteId' => 'getSuiteId',
         'milestoneId' => 'getMilestoneId',
         'automation' => 'getAutomation',
@@ -402,6 +408,7 @@ class TestCaseUpdate implements ModelInterface, ArrayAccess, \JsonSerializable
         $this->setIfExists('type', $data ?? [], null);
         $this->setIfExists('layer', $data ?? [], null);
         $this->setIfExists('isFlaky', $data ?? [], null);
+        $this->setIfExists('isMuted', $data ?? [], null);
         $this->setIfExists('suiteId', $data ?? [], null);
         $this->setIfExists('milestoneId', $data ?? [], null);
         $this->setIfExists('automation', $data ?? [], null);
@@ -742,6 +749,33 @@ class TestCaseUpdate implements ModelInterface, ArrayAccess, \JsonSerializable
             throw new \InvalidArgumentException('non-nullable isFlaky cannot be null');
         }
         $this->container['isFlaky'] = $isFlaky;
+
+        return $this;
+    }
+
+    /**
+     * Gets isMuted
+     *
+     * @return bool|null
+     */
+    public function getIsMuted()
+    {
+        return $this->container['isMuted'];
+    }
+
+    /**
+     * Sets isMuted
+     *
+     * @param bool|null $isMuted isMuted
+     *
+     * @return self
+     */
+    public function setIsMuted($isMuted)
+    {
+        if (is_null($isMuted)) {
+            throw new \InvalidArgumentException('non-nullable isMuted cannot be null');
+        }
+        $this->container['isMuted'] = $isMuted;
 
         return $this;
     }
