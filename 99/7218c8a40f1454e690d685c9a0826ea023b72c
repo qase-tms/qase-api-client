@@ -1,0 +1,37 @@
+composer.json
+  s_1029e32513ae75::t_911ef0d1cec769 41
+composer.lock
+  s_1029e32513ae75::t_aa43ad94470eac 7,2510
+docs/Model/TestCase.md
+  s_1029e32513ae75::t_369bff6f2b7847 18
+docs/Model/TestCaseCreate.md
+  s_1029e32513ae75::t_12cc399a360af4 17
+docs/Model/TestCaseUpdate.md
+  s_1029e32513ae75::t_991b049ca4d1a9 17
+docs/Model/TestCasebulkCasesInner.md
+  s_1029e32513ae75::t_0bea314fb0db6b 17
+src/Model/TestCase.php
+  s_1029e32513ae75::t_ef305f57dba307 72,116,158,280,322,364,472,866-892
+src/Model/TestCaseCreate.php
+  s_1029e32513ae75::t_dd7a08bf9651c0 71,107,141,255,289,323,423,773-799
+src/Model/TestCaseUpdate.php
+  s_1029e32513ae75::t_cb4e3d7500caa8 71,105,137,249,281,313,411,756-782
+src/Model/TestCasebulkCasesInner.php
+  s_1029e32513ae75::t_4f62c342a2cfff 71,108,143,258,293,328,429,780-806
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "997218c8a40f1454e690d685c9a0826ea023b72c",
+  "prompts": {},
+  "sessions": {
+    "s_1029e32513ae75": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a400ef28-b0c8-4e9d-9e08-1196781f5911",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "prostoandrei <avaganov@qase.io>"
+    }
+  }
+}
