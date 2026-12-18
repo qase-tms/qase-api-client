@@ -69,6 +69,7 @@ class TestCase implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => 'int',
         'layer' => 'int',
         'isFlaky' => 'int',
+        'isMuted' => 'bool',
         'behavior' => 'int',
         'automation' => 'int',
         'isManual' => 'bool',
@@ -112,6 +113,7 @@ class TestCase implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => null,
         'layer' => null,
         'isFlaky' => null,
+        'isMuted' => null,
         'behavior' => null,
         'automation' => null,
         'isManual' => null,
@@ -153,6 +155,7 @@ class TestCase implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => false,
         'layer' => false,
         'isFlaky' => false,
+        'isMuted' => false,
         'behavior' => false,
         'automation' => false,
         'isManual' => false,
@@ -274,6 +277,7 @@ class TestCase implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => 'type',
         'layer' => 'layer',
         'isFlaky' => 'is_flaky',
+        'isMuted' => 'is_muted',
         'behavior' => 'behavior',
         'automation' => 'automation',
         'isManual' => 'isManual',
@@ -315,6 +319,7 @@ class TestCase implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => 'setType',
         'layer' => 'setLayer',
         'isFlaky' => 'setIsFlaky',
+        'isMuted' => 'setIsMuted',
         'behavior' => 'setBehavior',
         'automation' => 'setAutomation',
         'isManual' => 'setIsManual',
@@ -356,6 +361,7 @@ class TestCase implements ModelInterface, ArrayAccess, \JsonSerializable
         'type' => 'getType',
         'layer' => 'getLayer',
         'isFlaky' => 'getIsFlaky',
+        'isMuted' => 'getIsMuted',
         'behavior' => 'getBehavior',
         'automation' => 'getAutomation',
         'isManual' => 'getIsManual',
@@ -463,6 +469,7 @@ class TestCase implements ModelInterface, ArrayAccess, \JsonSerializable
         $this->setIfExists('type', $data ?? [], null);
         $this->setIfExists('layer', $data ?? [], null);
         $this->setIfExists('isFlaky', $data ?? [], null);
+        $this->setIfExists('isMuted', $data ?? [], null);
         $this->setIfExists('behavior', $data ?? [], null);
         $this->setIfExists('automation', $data ?? [], null);
         $this->setIfExists('isManual', $data ?? [], null);
@@ -852,6 +859,33 @@ class TestCase implements ModelInterface, ArrayAccess, \JsonSerializable
             throw new \InvalidArgumentException('non-nullable isFlaky cannot be null');
         }
         $this->container['isFlaky'] = $isFlaky;
+
+        return $this;
+    }
+
+    /**
+     * Gets isMuted
+     *
+     * @return bool|null
+     */
+    public function getIsMuted()
+    {
+        return $this->container['isMuted'];
+    }
+
+    /**
+     * Sets isMuted
+     *
+     * @param bool|null $isMuted isMuted
+     *
+     * @return self
+     */
+    public function setIsMuted($isMuted)
+    {
+        if (is_null($isMuted)) {
+            throw new \InvalidArgumentException('non-nullable isMuted cannot be null');
+        }
+        $this->container['isMuted'] = $isMuted;
 
         return $this;
     }
