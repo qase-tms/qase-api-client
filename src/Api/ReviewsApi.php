@@ -81,16 +81,28 @@ class ReviewsApi
         'createReview' => [
             'application/json',
         ],
+        'createReviewComment' => [
+            'application/json',
+        ],
         'deleteReview' => [
             'application/json',
         ],
+        'deleteReviewComment' => [
+            'application/json',
+        ],
         'getReview' => [
+            'application/json',
+        ],
+        'getReviewComments' => [
             'application/json',
         ],
         'getReviews' => [
             'application/json',
         ],
         'updateReview' => [
+            'application/json',
+        ],
+        'updateReviewComment' => [
             'application/json',
         ],
     ];
@@ -772,6 +784,341 @@ class ReviewsApi
     }
 
     /**
+     * Operation createReviewComment
+     *
+     * Create a new review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  \Qase\APIClientV1\Model\ReviewCommentCreate $reviewCommentCreate reviewCommentCreate (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createReviewComment'] to see the possible values for this operation
+     *
+     * @throws \Qase\APIClientV1\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \InvalidArgumentException
+     * @return \Qase\APIClientV1\Model\ReviewCommentResponse
+     */
+    public function createReviewComment($code, $id, $reviewCommentCreate, string $contentType = self::contentTypes['createReviewComment'][0])
+    {
+        list($response) = $this->createReviewCommentWithHttpInfo($code, $id, $reviewCommentCreate, $contentType);
+        return $response;
+    }
+
+    /**
+     * Operation createReviewCommentWithHttpInfo
+     *
+     * Create a new review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  \Qase\APIClientV1\Model\ReviewCommentCreate $reviewCommentCreate (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createReviewComment'] to see the possible values for this operation
+     *
+     * @throws \Qase\APIClientV1\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \InvalidArgumentException
+     * @return array of \Qase\APIClientV1\Model\ReviewCommentResponse, HTTP status code, HTTP response headers (array of strings)
+     */
+    public function createReviewCommentWithHttpInfo($code, $id, $reviewCommentCreate, string $contentType = self::contentTypes['createReviewComment'][0])
+    {
+        $request = $this->createReviewCommentRequest($code, $id, $reviewCommentCreate, $contentType);
+
+        try {
+            $options = $this->createHttpClientOption();
+            try {
+                $response = $this->client->send($request, $options);
+            } catch (RequestException $e) {
+                $eResponse = $this->getExceptionResponse($e);
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    $eResponse ? $eResponse->getHeaders() : null,
+                    $eResponse ? (string) $eResponse->getBody() : null
+                );
+            } catch (NetworkExceptionInterface $e) {
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    null,
+                    null
+                );
+            }
+
+            $statusCode = $response->getStatusCode();
+
+
+            switch($statusCode) {
+                case 200:
+                    return $this->handleResponseWithDataType(
+                        '\Qase\APIClientV1\Model\ReviewCommentResponse',
+                        $request,
+                        $response,
+                    );
+            }
+
+            
+
+            if ($statusCode < 200 || $statusCode > 299) {
+                throw new ApiException(
+                    sprintf(
+                        '[%d] Error connecting to the API (%s)',
+                        $statusCode,
+                        (string) $request->getUri()
+                    ),
+                    $statusCode,
+                    $response->getHeaders(),
+                    (string) $response->getBody()
+                );
+            }
+
+            return $this->handleResponseWithDataType(
+                '\Qase\APIClientV1\Model\ReviewCommentResponse',
+                $request,
+                $response,
+            );
+        } catch (ApiException $e) {
+            switch ($e->getCode()) {
+                case 200:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\Qase\APIClientV1\Model\ReviewCommentResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+            }
+        
+
+            throw $e;
+        }
+    }
+
+    /**
+     * Operation createReviewCommentAsync
+     *
+     * Create a new review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  \Qase\APIClientV1\Model\ReviewCommentCreate $reviewCommentCreate (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createReviewComment'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Promise\PromiseInterface
+     */
+    public function createReviewCommentAsync($code, $id, $reviewCommentCreate, string $contentType = self::contentTypes['createReviewComment'][0])
+    {
+        return $this->createReviewCommentAsyncWithHttpInfo($code, $id, $reviewCommentCreate, $contentType)
+            ->then(
+                function ($response) {
+                    return $response[0];
+                }
+            );
+    }
+
+    /**
+     * Operation createReviewCommentAsyncWithHttpInfo
+     *
+     * Create a new review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  \Qase\APIClientV1\Model\ReviewCommentCreate $reviewCommentCreate (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createReviewComment'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Promise\PromiseInterface
+     */
+    public function createReviewCommentAsyncWithHttpInfo($code, $id, $reviewCommentCreate, string $contentType = self::contentTypes['createReviewComment'][0])
+    {
+        $returnType = '\Qase\APIClientV1\Model\ReviewCommentResponse';
+        $request = $this->createReviewCommentRequest($code, $id, $reviewCommentCreate, $contentType);
+
+        return $this->client
+            ->sendAsync($request, $this->createHttpClientOption())
+            ->then(
+                function ($response) use ($returnType) {
+                    if ($returnType === '\SplFileObject') {
+                        $content = $response->getBody(); //stream goes to serializer
+                    } else {
+                        $content = (string) $response->getBody();
+                        if ($returnType !== 'string') {
+                            $content = json_decode($content);
+                        }
+                    }
+
+                    return [
+                        ObjectSerializer::deserialize($content, $returnType, []),
+                        $response->getStatusCode(),
+                        $response->getHeaders()
+                    ];
+                },
+                function ($exception) {
+                    $response = $this->getExceptionResponse($exception);
+                    if ($response === null) {
+                        throw new ApiException(
+                            "[{$exception->getCode()}] {$exception->getMessage()}",
+                            (int) $exception->getCode(),
+                            null,
+                            null
+                        );
+                    }
+                    $statusCode = $response->getStatusCode();
+                    throw new ApiException(
+                        sprintf(
+                            '[%d] Error connecting to the API (%s)',
+                            $statusCode,
+                            $exception->getRequest()->getUri()
+                        ),
+                        $statusCode,
+                        $response->getHeaders(),
+                        (string) $response->getBody()
+                    );
+                }
+            );
+    }
+
+    /**
+     * Create request for operation 'createReviewComment'
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  \Qase\APIClientV1\Model\ReviewCommentCreate $reviewCommentCreate (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['createReviewComment'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Psr7\Request
+     */
+    public function createReviewCommentRequest($code, $id, $reviewCommentCreate, string $contentType = self::contentTypes['createReviewComment'][0])
+    {
+
+        // verify the required parameter 'code' is set
+        if ($code === null || (is_array($code) && count($code) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $code when calling createReviewComment'
+            );
+        }
+        if (strlen($code) > 10) {
+            throw new \InvalidArgumentException('invalid length for "$code" when calling ReviewsApi.createReviewComment, must be smaller than or equal to 10.');
+        }
+        if (strlen($code) < 2) {
+            throw new \InvalidArgumentException('invalid length for "$code" when calling ReviewsApi.createReviewComment, must be bigger than or equal to 2.');
+        }
+        
+        // verify the required parameter 'id' is set
+        if ($id === null || (is_array($id) && count($id) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $id when calling createReviewComment'
+            );
+        }
+
+        // verify the required parameter 'reviewCommentCreate' is set
+        if ($reviewCommentCreate === null || (is_array($reviewCommentCreate) && count($reviewCommentCreate) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $reviewCommentCreate when calling createReviewComment'
+            );
+        }
+
+
+        $resourcePath = '/review/{code}/{id}/comment';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $httpBody = '';
+        $multipart = false;
+
+
+
+        // path params
+        if ($code !== null) {
+            $resourcePath = str_replace(
+                '{code}',
+                ObjectSerializer::toPathValue($code),
+                $resourcePath
+            );
+        }
+        // path params
+        if ($id !== null) {
+            $resourcePath = str_replace(
+                '{id}',
+                ObjectSerializer::toPathValue($id),
+                $resourcePath
+            );
+        }
+
+
+        $headers = $this->headerSelector->selectHeaders(
+            ['application/json', ],
+            $contentType,
+            $multipart
+        );
+
+        // for model (json/xml)
+        if (isset($reviewCommentCreate)) {
+            if (stripos($headers['Content-Type'], 'application/json') !== false) {
+                # if Content-Type contains "application/json", json_encode the body
+                try {
+                    $httpBody = json_encode(ObjectSerializer::sanitizeForSerialization($reviewCommentCreate), JSON_THROW_ON_ERROR);
+                } catch (\JsonException $e) {
+                    throw new \InvalidArgumentException('json_encode error: ' . $e->getMessage(), 0, $e);
+                }
+            } else {
+                $httpBody = $reviewCommentCreate;
+            }
+        } elseif (count($formParams) > 0) {
+            if ($multipart) {
+                $multipartContents = [];
+                foreach ($formParams as $formParamName => $formParamValue) {
+                    $formParamValueItems = is_array($formParamValue) ? $formParamValue : [$formParamValue];
+                    foreach ($formParamValueItems as $formParamValueItem) {
+                        $multipartContents[] = [
+                            'name' => $formParamName,
+                            'contents' => $formParamValueItem
+                        ];
+                    }
+                }
+                // for HTTP post (form)
+                $httpBody = new MultipartStream($multipartContents);
+
+            } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
+                # if Content-Type contains "application/json", json_encode the form parameters
+                try {
+                    $httpBody = json_encode($formParams, JSON_THROW_ON_ERROR);
+                } catch (\JsonException $e) {
+                    throw new \InvalidArgumentException('json_encode error: ' . $e->getMessage(), 0, $e);
+                }
+            } else {
+                // for HTTP post (form)
+                $httpBody = ObjectSerializer::buildQuery($formParams);
+            }
+        }
+
+        // this endpoint requires API key authentication
+        $apiKey = $this->config->getApiKeyWithPrefix('Token');
+        if ($apiKey !== null) {
+            $headers['Token'] = $apiKey;
+        }
+
+        $defaultHeaders = [];
+        if ($this->config->getUserAgent()) {
+            $defaultHeaders['User-Agent'] = $this->config->getUserAgent();
+        }
+
+        $headers = array_merge(
+            $defaultHeaders,
+            $headerParams,
+            $headers
+        );
+
+        $operationHost = $this->config->getHost();
+        $query = ObjectSerializer::buildQuery($queryParams);
+        return new Request(
+            'POST',
+            $operationHost . $resourcePath . ($query ? "?{$query}" : ''),
+            $headers,
+            $httpBody
+        );
+    }
+
+    /**
      * Operation deleteReview
      *
      * Delete review
@@ -1084,6 +1431,338 @@ class ReviewsApi
     }
 
     /**
+     * Operation deleteReviewComment
+     *
+     * Delete review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  string $hash Comment hash. (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteReviewComment'] to see the possible values for this operation
+     *
+     * @throws \Qase\APIClientV1\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \InvalidArgumentException
+     * @return \Qase\APIClientV1\Model\HashResponse
+     */
+    public function deleteReviewComment($code, $id, $hash, string $contentType = self::contentTypes['deleteReviewComment'][0])
+    {
+        list($response) = $this->deleteReviewCommentWithHttpInfo($code, $id, $hash, $contentType);
+        return $response;
+    }
+
+    /**
+     * Operation deleteReviewCommentWithHttpInfo
+     *
+     * Delete review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  string $hash Comment hash. (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteReviewComment'] to see the possible values for this operation
+     *
+     * @throws \Qase\APIClientV1\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \InvalidArgumentException
+     * @return array of \Qase\APIClientV1\Model\HashResponse, HTTP status code, HTTP response headers (array of strings)
+     */
+    public function deleteReviewCommentWithHttpInfo($code, $id, $hash, string $contentType = self::contentTypes['deleteReviewComment'][0])
+    {
+        $request = $this->deleteReviewCommentRequest($code, $id, $hash, $contentType);
+
+        try {
+            $options = $this->createHttpClientOption();
+            try {
+                $response = $this->client->send($request, $options);
+            } catch (RequestException $e) {
+                $eResponse = $this->getExceptionResponse($e);
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    $eResponse ? $eResponse->getHeaders() : null,
+                    $eResponse ? (string) $eResponse->getBody() : null
+                );
+            } catch (NetworkExceptionInterface $e) {
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    null,
+                    null
+                );
+            }
+
+            $statusCode = $response->getStatusCode();
+
+
+            switch($statusCode) {
+                case 200:
+                    return $this->handleResponseWithDataType(
+                        '\Qase\APIClientV1\Model\HashResponse',
+                        $request,
+                        $response,
+                    );
+            }
+
+            
+
+            if ($statusCode < 200 || $statusCode > 299) {
+                throw new ApiException(
+                    sprintf(
+                        '[%d] Error connecting to the API (%s)',
+                        $statusCode,
+                        (string) $request->getUri()
+                    ),
+                    $statusCode,
+                    $response->getHeaders(),
+                    (string) $response->getBody()
+                );
+            }
+
+            return $this->handleResponseWithDataType(
+                '\Qase\APIClientV1\Model\HashResponse',
+                $request,
+                $response,
+            );
+        } catch (ApiException $e) {
+            switch ($e->getCode()) {
+                case 200:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\Qase\APIClientV1\Model\HashResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+            }
+        
+
+            throw $e;
+        }
+    }
+
+    /**
+     * Operation deleteReviewCommentAsync
+     *
+     * Delete review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  string $hash Comment hash. (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteReviewComment'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Promise\PromiseInterface
+     */
+    public function deleteReviewCommentAsync($code, $id, $hash, string $contentType = self::contentTypes['deleteReviewComment'][0])
+    {
+        return $this->deleteReviewCommentAsyncWithHttpInfo($code, $id, $hash, $contentType)
+            ->then(
+                function ($response) {
+                    return $response[0];
+                }
+            );
+    }
+
+    /**
+     * Operation deleteReviewCommentAsyncWithHttpInfo
+     *
+     * Delete review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  string $hash Comment hash. (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteReviewComment'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Promise\PromiseInterface
+     */
+    public function deleteReviewCommentAsyncWithHttpInfo($code, $id, $hash, string $contentType = self::contentTypes['deleteReviewComment'][0])
+    {
+        $returnType = '\Qase\APIClientV1\Model\HashResponse';
+        $request = $this->deleteReviewCommentRequest($code, $id, $hash, $contentType);
+
+        return $this->client
+            ->sendAsync($request, $this->createHttpClientOption())
+            ->then(
+                function ($response) use ($returnType) {
+                    if ($returnType === '\SplFileObject') {
+                        $content = $response->getBody(); //stream goes to serializer
+                    } else {
+                        $content = (string) $response->getBody();
+                        if ($returnType !== 'string') {
+                            $content = json_decode($content);
+                        }
+                    }
+
+                    return [
+                        ObjectSerializer::deserialize($content, $returnType, []),
+                        $response->getStatusCode(),
+                        $response->getHeaders()
+                    ];
+                },
+                function ($exception) {
+                    $response = $this->getExceptionResponse($exception);
+                    if ($response === null) {
+                        throw new ApiException(
+                            "[{$exception->getCode()}] {$exception->getMessage()}",
+                            (int) $exception->getCode(),
+                            null,
+                            null
+                        );
+                    }
+                    $statusCode = $response->getStatusCode();
+                    throw new ApiException(
+                        sprintf(
+                            '[%d] Error connecting to the API (%s)',
+                            $statusCode,
+                            $exception->getRequest()->getUri()
+                        ),
+                        $statusCode,
+                        $response->getHeaders(),
+                        (string) $response->getBody()
+                    );
+                }
+            );
+    }
+
+    /**
+     * Create request for operation 'deleteReviewComment'
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  string $hash Comment hash. (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['deleteReviewComment'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Psr7\Request
+     */
+    public function deleteReviewCommentRequest($code, $id, $hash, string $contentType = self::contentTypes['deleteReviewComment'][0])
+    {
+
+        // verify the required parameter 'code' is set
+        if ($code === null || (is_array($code) && count($code) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $code when calling deleteReviewComment'
+            );
+        }
+        if (strlen($code) > 10) {
+            throw new \InvalidArgumentException('invalid length for "$code" when calling ReviewsApi.deleteReviewComment, must be smaller than or equal to 10.');
+        }
+        if (strlen($code) < 2) {
+            throw new \InvalidArgumentException('invalid length for "$code" when calling ReviewsApi.deleteReviewComment, must be bigger than or equal to 2.');
+        }
+        
+        // verify the required parameter 'id' is set
+        if ($id === null || (is_array($id) && count($id) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $id when calling deleteReviewComment'
+            );
+        }
+
+        // verify the required parameter 'hash' is set
+        if ($hash === null || (is_array($hash) && count($hash) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $hash when calling deleteReviewComment'
+            );
+        }
+
+
+        $resourcePath = '/review/{code}/{id}/comment/{hash}';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $httpBody = '';
+        $multipart = false;
+
+
+
+        // path params
+        if ($code !== null) {
+            $resourcePath = str_replace(
+                '{code}',
+                ObjectSerializer::toPathValue($code),
+                $resourcePath
+            );
+        }
+        // path params
+        if ($id !== null) {
+            $resourcePath = str_replace(
+                '{id}',
+                ObjectSerializer::toPathValue($id),
+                $resourcePath
+            );
+        }
+        // path params
+        if ($hash !== null) {
+            $resourcePath = str_replace(
+                '{hash}',
+                ObjectSerializer::toPathValue($hash),
+                $resourcePath
+            );
+        }
+
+
+        $headers = $this->headerSelector->selectHeaders(
+            ['application/json', ],
+            $contentType,
+            $multipart
+        );
+
+        // for model (json/xml)
+        if (count($formParams) > 0) {
+            if ($multipart) {
+                $multipartContents = [];
+                foreach ($formParams as $formParamName => $formParamValue) {
+                    $formParamValueItems = is_array($formParamValue) ? $formParamValue : [$formParamValue];
+                    foreach ($formParamValueItems as $formParamValueItem) {
+                        $multipartContents[] = [
+                            'name' => $formParamName,
+                            'contents' => $formParamValueItem
+                        ];
+                    }
+                }
+                // for HTTP post (form)
+                $httpBody = new MultipartStream($multipartContents);
+
+            } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
+                # if Content-Type contains "application/json", json_encode the form parameters
+                try {
+                    $httpBody = json_encode($formParams, JSON_THROW_ON_ERROR);
+                } catch (\JsonException $e) {
+                    throw new \InvalidArgumentException('json_encode error: ' . $e->getMessage(), 0, $e);
+                }
+            } else {
+                // for HTTP post (form)
+                $httpBody = ObjectSerializer::buildQuery($formParams);
+            }
+        }
+
+        // this endpoint requires API key authentication
+        $apiKey = $this->config->getApiKeyWithPrefix('Token');
+        if ($apiKey !== null) {
+            $headers['Token'] = $apiKey;
+        }
+
+        $defaultHeaders = [];
+        if ($this->config->getUserAgent()) {
+            $defaultHeaders['User-Agent'] = $this->config->getUserAgent();
+        }
+
+        $headers = array_merge(
+            $defaultHeaders,
+            $headerParams,
+            $headers
+        );
+
+        $operationHost = $this->config->getHost();
+        $query = ObjectSerializer::buildQuery($queryParams);
+        return new Request(
+            'DELETE',
+            $operationHost . $resourcePath . ($query ? "?{$query}" : ''),
+            $headers,
+            $httpBody
+        );
+    }
+
+    /**
      * Operation getReview
      *
      * Get a specific review
@@ -1313,6 +1992,360 @@ class ReviewsApi
         $httpBody = '';
         $multipart = false;
 
+
+
+        // path params
+        if ($code !== null) {
+            $resourcePath = str_replace(
+                '{code}',
+                ObjectSerializer::toPathValue($code),
+                $resourcePath
+            );
+        }
+        // path params
+        if ($id !== null) {
+            $resourcePath = str_replace(
+                '{id}',
+                ObjectSerializer::toPathValue($id),
+                $resourcePath
+            );
+        }
+
+
+        $headers = $this->headerSelector->selectHeaders(
+            ['application/json', ],
+            $contentType,
+            $multipart
+        );
+
+        // for model (json/xml)
+        if (count($formParams) > 0) {
+            if ($multipart) {
+                $multipartContents = [];
+                foreach ($formParams as $formParamName => $formParamValue) {
+                    $formParamValueItems = is_array($formParamValue) ? $formParamValue : [$formParamValue];
+                    foreach ($formParamValueItems as $formParamValueItem) {
+                        $multipartContents[] = [
+                            'name' => $formParamName,
+                            'contents' => $formParamValueItem
+                        ];
+                    }
+                }
+                // for HTTP post (form)
+                $httpBody = new MultipartStream($multipartContents);
+
+            } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
+                # if Content-Type contains "application/json", json_encode the form parameters
+                try {
+                    $httpBody = json_encode($formParams, JSON_THROW_ON_ERROR);
+                } catch (\JsonException $e) {
+                    throw new \InvalidArgumentException('json_encode error: ' . $e->getMessage(), 0, $e);
+                }
+            } else {
+                // for HTTP post (form)
+                $httpBody = ObjectSerializer::buildQuery($formParams);
+            }
+        }
+
+        // this endpoint requires API key authentication
+        $apiKey = $this->config->getApiKeyWithPrefix('Token');
+        if ($apiKey !== null) {
+            $headers['Token'] = $apiKey;
+        }
+
+        $defaultHeaders = [];
+        if ($this->config->getUserAgent()) {
+            $defaultHeaders['User-Agent'] = $this->config->getUserAgent();
+        }
+
+        $headers = array_merge(
+            $defaultHeaders,
+            $headerParams,
+            $headers
+        );
+
+        $operationHost = $this->config->getHost();
+        $query = ObjectSerializer::buildQuery($queryParams);
+        return new Request(
+            'GET',
+            $operationHost . $resourcePath . ($query ? "?{$query}" : ''),
+            $headers,
+            $httpBody
+        );
+    }
+
+    /**
+     * Operation getReviewComments
+     *
+     * Get all review comments
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  int|null $limit A number of entities in result set. (optional, default to 10)
+     * @param  int|null $offset How many entities should be skipped. (optional, default to 0)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getReviewComments'] to see the possible values for this operation
+     *
+     * @throws \Qase\APIClientV1\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \InvalidArgumentException
+     * @return \Qase\APIClientV1\Model\ReviewCommentListResponse
+     */
+    public function getReviewComments($code, $id, $limit = 10, $offset = 0, string $contentType = self::contentTypes['getReviewComments'][0])
+    {
+        list($response) = $this->getReviewCommentsWithHttpInfo($code, $id, $limit, $offset, $contentType);
+        return $response;
+    }
+
+    /**
+     * Operation getReviewCommentsWithHttpInfo
+     *
+     * Get all review comments
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  int|null $limit A number of entities in result set. (optional, default to 10)
+     * @param  int|null $offset How many entities should be skipped. (optional, default to 0)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getReviewComments'] to see the possible values for this operation
+     *
+     * @throws \Qase\APIClientV1\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \InvalidArgumentException
+     * @return array of \Qase\APIClientV1\Model\ReviewCommentListResponse, HTTP status code, HTTP response headers (array of strings)
+     */
+    public function getReviewCommentsWithHttpInfo($code, $id, $limit = 10, $offset = 0, string $contentType = self::contentTypes['getReviewComments'][0])
+    {
+        $request = $this->getReviewCommentsRequest($code, $id, $limit, $offset, $contentType);
+
+        try {
+            $options = $this->createHttpClientOption();
+            try {
+                $response = $this->client->send($request, $options);
+            } catch (RequestException $e) {
+                $eResponse = $this->getExceptionResponse($e);
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    $eResponse ? $eResponse->getHeaders() : null,
+                    $eResponse ? (string) $eResponse->getBody() : null
+                );
+            } catch (NetworkExceptionInterface $e) {
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    null,
+                    null
+                );
+            }
+
+            $statusCode = $response->getStatusCode();
+
+
+            switch($statusCode) {
+                case 200:
+                    return $this->handleResponseWithDataType(
+                        '\Qase\APIClientV1\Model\ReviewCommentListResponse',
+                        $request,
+                        $response,
+                    );
+            }
+
+            
+
+            if ($statusCode < 200 || $statusCode > 299) {
+                throw new ApiException(
+                    sprintf(
+                        '[%d] Error connecting to the API (%s)',
+                        $statusCode,
+                        (string) $request->getUri()
+                    ),
+                    $statusCode,
+                    $response->getHeaders(),
+                    (string) $response->getBody()
+                );
+            }
+
+            return $this->handleResponseWithDataType(
+                '\Qase\APIClientV1\Model\ReviewCommentListResponse',
+                $request,
+                $response,
+            );
+        } catch (ApiException $e) {
+            switch ($e->getCode()) {
+                case 200:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\Qase\APIClientV1\Model\ReviewCommentListResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+            }
+        
+
+            throw $e;
+        }
+    }
+
+    /**
+     * Operation getReviewCommentsAsync
+     *
+     * Get all review comments
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  int|null $limit A number of entities in result set. (optional, default to 10)
+     * @param  int|null $offset How many entities should be skipped. (optional, default to 0)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getReviewComments'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Promise\PromiseInterface
+     */
+    public function getReviewCommentsAsync($code, $id, $limit = 10, $offset = 0, string $contentType = self::contentTypes['getReviewComments'][0])
+    {
+        return $this->getReviewCommentsAsyncWithHttpInfo($code, $id, $limit, $offset, $contentType)
+            ->then(
+                function ($response) {
+                    return $response[0];
+                }
+            );
+    }
+
+    /**
+     * Operation getReviewCommentsAsyncWithHttpInfo
+     *
+     * Get all review comments
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  int|null $limit A number of entities in result set. (optional, default to 10)
+     * @param  int|null $offset How many entities should be skipped. (optional, default to 0)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getReviewComments'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Promise\PromiseInterface
+     */
+    public function getReviewCommentsAsyncWithHttpInfo($code, $id, $limit = 10, $offset = 0, string $contentType = self::contentTypes['getReviewComments'][0])
+    {
+        $returnType = '\Qase\APIClientV1\Model\ReviewCommentListResponse';
+        $request = $this->getReviewCommentsRequest($code, $id, $limit, $offset, $contentType);
+
+        return $this->client
+            ->sendAsync($request, $this->createHttpClientOption())
+            ->then(
+                function ($response) use ($returnType) {
+                    if ($returnType === '\SplFileObject') {
+                        $content = $response->getBody(); //stream goes to serializer
+                    } else {
+                        $content = (string) $response->getBody();
+                        if ($returnType !== 'string') {
+                            $content = json_decode($content);
+                        }
+                    }
+
+                    return [
+                        ObjectSerializer::deserialize($content, $returnType, []),
+                        $response->getStatusCode(),
+                        $response->getHeaders()
+                    ];
+                },
+                function ($exception) {
+                    $response = $this->getExceptionResponse($exception);
+                    if ($response === null) {
+                        throw new ApiException(
+                            "[{$exception->getCode()}] {$exception->getMessage()}",
+                            (int) $exception->getCode(),
+                            null,
+                            null
+                        );
+                    }
+                    $statusCode = $response->getStatusCode();
+                    throw new ApiException(
+                        sprintf(
+                            '[%d] Error connecting to the API (%s)',
+                            $statusCode,
+                            $exception->getRequest()->getUri()
+                        ),
+                        $statusCode,
+                        $response->getHeaders(),
+                        (string) $response->getBody()
+                    );
+                }
+            );
+    }
+
+    /**
+     * Create request for operation 'getReviewComments'
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  int|null $limit A number of entities in result set. (optional, default to 10)
+     * @param  int|null $offset How many entities should be skipped. (optional, default to 0)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['getReviewComments'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Psr7\Request
+     */
+    public function getReviewCommentsRequest($code, $id, $limit = 10, $offset = 0, string $contentType = self::contentTypes['getReviewComments'][0])
+    {
+
+        // verify the required parameter 'code' is set
+        if ($code === null || (is_array($code) && count($code) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $code when calling getReviewComments'
+            );
+        }
+        if (strlen($code) > 10) {
+            throw new \InvalidArgumentException('invalid length for "$code" when calling ReviewsApi.getReviewComments, must be smaller than or equal to 10.');
+        }
+        if (strlen($code) < 2) {
+            throw new \InvalidArgumentException('invalid length for "$code" when calling ReviewsApi.getReviewComments, must be bigger than or equal to 2.');
+        }
+        
+        // verify the required parameter 'id' is set
+        if ($id === null || (is_array($id) && count($id) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $id when calling getReviewComments'
+            );
+        }
+
+        if ($limit !== null && $limit > 100) {
+            throw new \InvalidArgumentException('invalid value for "$limit" when calling ReviewsApi.getReviewComments, must be smaller than or equal to 100.');
+        }
+        if ($limit !== null && $limit < 1) {
+            throw new \InvalidArgumentException('invalid value for "$limit" when calling ReviewsApi.getReviewComments, must be bigger than or equal to 1.');
+        }
+        
+        if ($offset !== null && $offset > 100000) {
+            throw new \InvalidArgumentException('invalid value for "$offset" when calling ReviewsApi.getReviewComments, must be smaller than or equal to 100000.');
+        }
+        if ($offset !== null && $offset < 0) {
+            throw new \InvalidArgumentException('invalid value for "$offset" when calling ReviewsApi.getReviewComments, must be bigger than or equal to 0.');
+        }
+        
+
+        $resourcePath = '/review/{code}/{id}/comment';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $httpBody = '';
+        $multipart = false;
+
+        // query params
+        $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
+            $limit,
+            'limit', // param base name
+            'integer', // openApiType
+            '', // style
+            false, // explode
+            false // required
+        ) ?? []);
+        // query params
+        $queryParams = array_merge($queryParams, ObjectSerializer::toQueryValue(
+            $offset,
+            'offset', // param base name
+            'integer', // openApiType
+            '', // style
+            false, // explode
+            false // required
+        ) ?? []);
 
 
         // path params
@@ -2098,6 +3131,361 @@ class ReviewsApi
                 }
             } else {
                 $httpBody = $reviewUpdate;
+            }
+        } elseif (count($formParams) > 0) {
+            if ($multipart) {
+                $multipartContents = [];
+                foreach ($formParams as $formParamName => $formParamValue) {
+                    $formParamValueItems = is_array($formParamValue) ? $formParamValue : [$formParamValue];
+                    foreach ($formParamValueItems as $formParamValueItem) {
+                        $multipartContents[] = [
+                            'name' => $formParamName,
+                            'contents' => $formParamValueItem
+                        ];
+                    }
+                }
+                // for HTTP post (form)
+                $httpBody = new MultipartStream($multipartContents);
+
+            } elseif (stripos($headers['Content-Type'], 'application/json') !== false) {
+                # if Content-Type contains "application/json", json_encode the form parameters
+                try {
+                    $httpBody = json_encode($formParams, JSON_THROW_ON_ERROR);
+                } catch (\JsonException $e) {
+                    throw new \InvalidArgumentException('json_encode error: ' . $e->getMessage(), 0, $e);
+                }
+            } else {
+                // for HTTP post (form)
+                $httpBody = ObjectSerializer::buildQuery($formParams);
+            }
+        }
+
+        // this endpoint requires API key authentication
+        $apiKey = $this->config->getApiKeyWithPrefix('Token');
+        if ($apiKey !== null) {
+            $headers['Token'] = $apiKey;
+        }
+
+        $defaultHeaders = [];
+        if ($this->config->getUserAgent()) {
+            $defaultHeaders['User-Agent'] = $this->config->getUserAgent();
+        }
+
+        $headers = array_merge(
+            $defaultHeaders,
+            $headerParams,
+            $headers
+        );
+
+        $operationHost = $this->config->getHost();
+        $query = ObjectSerializer::buildQuery($queryParams);
+        return new Request(
+            'PATCH',
+            $operationHost . $resourcePath . ($query ? "?{$query}" : ''),
+            $headers,
+            $httpBody
+        );
+    }
+
+    /**
+     * Operation updateReviewComment
+     *
+     * Update review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  string $hash Comment hash. (required)
+     * @param  \Qase\APIClientV1\Model\ReviewCommentUpdate $reviewCommentUpdate reviewCommentUpdate (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateReviewComment'] to see the possible values for this operation
+     *
+     * @throws \Qase\APIClientV1\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \InvalidArgumentException
+     * @return \Qase\APIClientV1\Model\ReviewCommentResponse
+     */
+    public function updateReviewComment($code, $id, $hash, $reviewCommentUpdate, string $contentType = self::contentTypes['updateReviewComment'][0])
+    {
+        list($response) = $this->updateReviewCommentWithHttpInfo($code, $id, $hash, $reviewCommentUpdate, $contentType);
+        return $response;
+    }
+
+    /**
+     * Operation updateReviewCommentWithHttpInfo
+     *
+     * Update review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  string $hash Comment hash. (required)
+     * @param  \Qase\APIClientV1\Model\ReviewCommentUpdate $reviewCommentUpdate (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateReviewComment'] to see the possible values for this operation
+     *
+     * @throws \Qase\APIClientV1\ApiException on non-2xx response or if the response body is not in the expected format
+     * @throws \InvalidArgumentException
+     * @return array of \Qase\APIClientV1\Model\ReviewCommentResponse, HTTP status code, HTTP response headers (array of strings)
+     */
+    public function updateReviewCommentWithHttpInfo($code, $id, $hash, $reviewCommentUpdate, string $contentType = self::contentTypes['updateReviewComment'][0])
+    {
+        $request = $this->updateReviewCommentRequest($code, $id, $hash, $reviewCommentUpdate, $contentType);
+
+        try {
+            $options = $this->createHttpClientOption();
+            try {
+                $response = $this->client->send($request, $options);
+            } catch (RequestException $e) {
+                $eResponse = $this->getExceptionResponse($e);
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    $eResponse ? $eResponse->getHeaders() : null,
+                    $eResponse ? (string) $eResponse->getBody() : null
+                );
+            } catch (NetworkExceptionInterface $e) {
+                throw new ApiException(
+                    "[{$e->getCode()}] {$e->getMessage()}",
+                    (int) $e->getCode(),
+                    null,
+                    null
+                );
+            }
+
+            $statusCode = $response->getStatusCode();
+
+
+            switch($statusCode) {
+                case 200:
+                    return $this->handleResponseWithDataType(
+                        '\Qase\APIClientV1\Model\ReviewCommentResponse',
+                        $request,
+                        $response,
+                    );
+            }
+
+            
+
+            if ($statusCode < 200 || $statusCode > 299) {
+                throw new ApiException(
+                    sprintf(
+                        '[%d] Error connecting to the API (%s)',
+                        $statusCode,
+                        (string) $request->getUri()
+                    ),
+                    $statusCode,
+                    $response->getHeaders(),
+                    (string) $response->getBody()
+                );
+            }
+
+            return $this->handleResponseWithDataType(
+                '\Qase\APIClientV1\Model\ReviewCommentResponse',
+                $request,
+                $response,
+            );
+        } catch (ApiException $e) {
+            switch ($e->getCode()) {
+                case 200:
+                    $data = ObjectSerializer::deserialize(
+                        $e->getResponseBody(),
+                        '\Qase\APIClientV1\Model\ReviewCommentResponse',
+                        $e->getResponseHeaders()
+                    );
+                    $e->setResponseObject($data);
+                    throw $e;
+            }
+        
+
+            throw $e;
+        }
+    }
+
+    /**
+     * Operation updateReviewCommentAsync
+     *
+     * Update review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  string $hash Comment hash. (required)
+     * @param  \Qase\APIClientV1\Model\ReviewCommentUpdate $reviewCommentUpdate (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateReviewComment'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Promise\PromiseInterface
+     */
+    public function updateReviewCommentAsync($code, $id, $hash, $reviewCommentUpdate, string $contentType = self::contentTypes['updateReviewComment'][0])
+    {
+        return $this->updateReviewCommentAsyncWithHttpInfo($code, $id, $hash, $reviewCommentUpdate, $contentType)
+            ->then(
+                function ($response) {
+                    return $response[0];
+                }
+            );
+    }
+
+    /**
+     * Operation updateReviewCommentAsyncWithHttpInfo
+     *
+     * Update review comment
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  string $hash Comment hash. (required)
+     * @param  \Qase\APIClientV1\Model\ReviewCommentUpdate $reviewCommentUpdate (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateReviewComment'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Promise\PromiseInterface
+     */
+    public function updateReviewCommentAsyncWithHttpInfo($code, $id, $hash, $reviewCommentUpdate, string $contentType = self::contentTypes['updateReviewComment'][0])
+    {
+        $returnType = '\Qase\APIClientV1\Model\ReviewCommentResponse';
+        $request = $this->updateReviewCommentRequest($code, $id, $hash, $reviewCommentUpdate, $contentType);
+
+        return $this->client
+            ->sendAsync($request, $this->createHttpClientOption())
+            ->then(
+                function ($response) use ($returnType) {
+                    if ($returnType === '\SplFileObject') {
+                        $content = $response->getBody(); //stream goes to serializer
+                    } else {
+                        $content = (string) $response->getBody();
+                        if ($returnType !== 'string') {
+                            $content = json_decode($content);
+                        }
+                    }
+
+                    return [
+                        ObjectSerializer::deserialize($content, $returnType, []),
+                        $response->getStatusCode(),
+                        $response->getHeaders()
+                    ];
+                },
+                function ($exception) {
+                    $response = $this->getExceptionResponse($exception);
+                    if ($response === null) {
+                        throw new ApiException(
+                            "[{$exception->getCode()}] {$exception->getMessage()}",
+                            (int) $exception->getCode(),
+                            null,
+                            null
+                        );
+                    }
+                    $statusCode = $response->getStatusCode();
+                    throw new ApiException(
+                        sprintf(
+                            '[%d] Error connecting to the API (%s)',
+                            $statusCode,
+                            $exception->getRequest()->getUri()
+                        ),
+                        $statusCode,
+                        $response->getHeaders(),
+                        (string) $response->getBody()
+                    );
+                }
+            );
+    }
+
+    /**
+     * Create request for operation 'updateReviewComment'
+     *
+     * @param  string $code Code of project, where to search entities. (required)
+     * @param  int $id Identifier. (required)
+     * @param  string $hash Comment hash. (required)
+     * @param  \Qase\APIClientV1\Model\ReviewCommentUpdate $reviewCommentUpdate (required)
+     * @param  string $contentType The value for the Content-Type header. Check self::contentTypes['updateReviewComment'] to see the possible values for this operation
+     *
+     * @throws \InvalidArgumentException
+     * @return \GuzzleHttp\Psr7\Request
+     */
+    public function updateReviewCommentRequest($code, $id, $hash, $reviewCommentUpdate, string $contentType = self::contentTypes['updateReviewComment'][0])
+    {
+
+        // verify the required parameter 'code' is set
+        if ($code === null || (is_array($code) && count($code) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $code when calling updateReviewComment'
+            );
+        }
+        if (strlen($code) > 10) {
+            throw new \InvalidArgumentException('invalid length for "$code" when calling ReviewsApi.updateReviewComment, must be smaller than or equal to 10.');
+        }
+        if (strlen($code) < 2) {
+            throw new \InvalidArgumentException('invalid length for "$code" when calling ReviewsApi.updateReviewComment, must be bigger than or equal to 2.');
+        }
+        
+        // verify the required parameter 'id' is set
+        if ($id === null || (is_array($id) && count($id) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $id when calling updateReviewComment'
+            );
+        }
+
+        // verify the required parameter 'hash' is set
+        if ($hash === null || (is_array($hash) && count($hash) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $hash when calling updateReviewComment'
+            );
+        }
+
+        // verify the required parameter 'reviewCommentUpdate' is set
+        if ($reviewCommentUpdate === null || (is_array($reviewCommentUpdate) && count($reviewCommentUpdate) === 0)) {
+            throw new \InvalidArgumentException(
+                'Missing the required parameter $reviewCommentUpdate when calling updateReviewComment'
+            );
+        }
+
+
+        $resourcePath = '/review/{code}/{id}/comment/{hash}';
+        $formParams = [];
+        $queryParams = [];
+        $headerParams = [];
+        $httpBody = '';
+        $multipart = false;
+
+
+
+        // path params
+        if ($code !== null) {
+            $resourcePath = str_replace(
+                '{code}',
+                ObjectSerializer::toPathValue($code),
+                $resourcePath
+            );
+        }
+        // path params
+        if ($id !== null) {
+            $resourcePath = str_replace(
+                '{id}',
+                ObjectSerializer::toPathValue($id),
+                $resourcePath
+            );
+        }
+        // path params
+        if ($hash !== null) {
+            $resourcePath = str_replace(
+                '{hash}',
+                ObjectSerializer::toPathValue($hash),
+                $resourcePath
+            );
+        }
+
+
+        $headers = $this->headerSelector->selectHeaders(
+            ['application/json', ],
+            $contentType,
+            $multipart
+        );
+
+        // for model (json/xml)
+        if (isset($reviewCommentUpdate)) {
+            if (stripos($headers['Content-Type'], 'application/json') !== false) {
+                # if Content-Type contains "application/json", json_encode the body
+                try {
+                    $httpBody = json_encode(ObjectSerializer::sanitizeForSerialization($reviewCommentUpdate), JSON_THROW_ON_ERROR);
+                } catch (\JsonException $e) {
+                    throw new \InvalidArgumentException('json_encode error: ' . $e->getMessage(), 0, $e);
+                }
+            } else {
+                $httpBody = $reviewCommentUpdate;
             }
         } elseif (count($formParams) > 0) {
             if ($multipart) {
